@@ -36,14 +36,14 @@ class TACU_UN_Autumn_U_B_Rifleman: TACU_Main_U_BLUFOR_Soldier_Base {
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     headgearList[] = {
         "lxWS_H_PASGT_basic_UN_F", 0.5,
@@ -101,14 +101,14 @@ class TACU_UN_Autumn_U_B_Marksman: TACU_UN_Autumn_U_B_Rifleman {
     magazines[] = {
         mag_7("TACU_Magazine_20Rnd_762_SCARH"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnmagazines[] = {
         mag_7("TACU_Magazine_20Rnd_762_SCARH"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_UN_Autumn_U_B_Marksman);
 };
@@ -163,14 +163,14 @@ class TACU_UN_Autumn_U_B_Machinegunner: TACU_UN_Autumn_U_B_Rifleman {
     magazines[] = {
         mag_2("TACU_Magazine_200Rnd_556_Pouch"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_2("TACU_Magazine_200Rnd_556_Pouch"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_UN_Autumn_U_B_Machinegunner);
 };
@@ -211,15 +211,15 @@ class TACU_UN_Autumn_U_B_AT: TACU_UN_Autumn_U_B_Rifleman {
         "MRAWS_HEAT55_F",
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         "MRAWS_HEAT55_F",
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_UN_Autumn_U_B_AT);
 };
@@ -249,12 +249,12 @@ class TACU_UN_Autumn_U_B_Driver: TACU_UN_Autumn_U_B_Rifleman {
     magazines[] = {
         mag_2("TACU_Magazine_50Rnd_P90"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_2("TACU_Magazine_50Rnd_P90"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     headGearList[] = {"lxWS_H_HelmetCrew_Blue", 1};
     EDITORPREVIEW(TACU_UN_Autumn_U_B_Driver);

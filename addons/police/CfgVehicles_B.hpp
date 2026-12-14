@@ -34,14 +34,14 @@ class TACU_Police_U_B_CT_Rifleman: TACU_Main_U_BLUFOR_Soldier_Base {
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_STANAG"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_STANAG"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     headgearList[] = {"TACU_Police_Helmet_PASGT_Neck_PoliceBlack", 1};
     CBA_facewearList[] = {"G_Bandanna_shades", 0.8, "G_Bandanna_sport", 0.2};
@@ -63,14 +63,14 @@ class TACU_Police_U_B_CT_Breacher: TACU_Police_U_B_CT_Rifleman {
     magazines[] = {
         mag_12("CUP_8Rnd_12Gauge_Pellets_No00_Buck"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_12("CUP_8Rnd_12Gauge_Pellets_No00_Buck"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Police_U_B_CT_Breacher);
 };
@@ -100,13 +100,13 @@ class TACU_Police_U_B_CT_RiotControl: TACU_Police_U_B_CT_Rifleman {
     respawnWeapons[] = {"CUP_hgun_BallisticShield_Armed_M9", "Throw", "Put"};
     magazines[] = {
         mag_12("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Police_U_B_CT_RiotControl);
 };

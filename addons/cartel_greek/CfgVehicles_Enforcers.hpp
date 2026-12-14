@@ -36,12 +36,12 @@ class TACU_Cartel_Greek_U_O_Enforcer_Rifleman_01: TACU_Main_U_OPFOR_Soldier_Base
     magazines[] = {
         mag_12("TACU_Magazine_30Rnd_556_G36"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_30Rnd_556_G36"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     headgearList[] = {"H_PASGT_basic_black_F", 1};
     CBA_facewearList[] = {"G_Balaclava_blk", 1};
@@ -63,13 +63,13 @@ class TACU_Cartel_Greek_U_O_Enforcer_Rifleman_02: TACU_Cartel_Greek_U_O_Enforcer
         mag_10("TACU_Magazine_30Rnd_556_G36"),
         mag_6("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_556_G36"),
         mag_6("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Cartel_Greek_U_O_Enforcer_Rifleman_02);
 };
@@ -89,12 +89,12 @@ class TACU_Cartel_Greek_U_O_Enforcer_Rifleman_03: TACU_Cartel_Greek_U_O_Enforcer
     magazines[] = {
         mag_12("TACU_Magazine_30Rnd_556_G36"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_30Rnd_556_G36"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Cartel_Greek_U_O_Enforcer_Rifleman_03);
 };
@@ -117,13 +117,13 @@ class TACU_Cartel_Greek_U_O_Enforcer_Rifleman_04: TACU_Cartel_Greek_U_O_Enforcer
         mag_11("TACU_Magazine_30Rnd_556_G36"),
         "RPG7_F",
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_11("TACU_Magazine_30Rnd_556_G36"),
         "RPG7_F",
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Cartel_Greek_U_O_Enforcer_Rifleman_04);
 };
@@ -143,12 +143,12 @@ class TACU_Cartel_Greek_U_O_Enforcer_Rifleman_05: TACU_Cartel_Greek_U_O_Enforcer
     magazines[] = {
         mag_11("TACU_Magazine_20Rnd_M1A"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_11("TACU_Magazine_20Rnd_M1A"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Cartel_Greek_U_O_Enforcer_Rifleman_05);
 };
@@ -168,12 +168,12 @@ class TACU_Cartel_Greek_U_O_Enforcer_Rifleman_06: TACU_Cartel_Greek_U_O_Enforcer
     magazines[] = {
         mag_6("TACU_Magazine_100Rnd_556_G36_BetaC"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_6("TACU_Magazine_100Rnd_556_G36_BetaC"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Cartel_Greek_U_O_Enforcer_Rifleman_06);
 };
@@ -193,12 +193,12 @@ class TACU_Cartel_Greek_U_O_Enforcer_Rifleman_07: TACU_Cartel_Greek_U_O_Enforcer
     magazines[] = {
         mag_9("CUP_12Rnd_B_Saiga12_Buck_0"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_9("CUP_12Rnd_B_Saiga12_Buck_0"),
         mag_2("TACU_Magazine_15Rnd_M9"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Cartel_Greek_U_O_Enforcer_Rifleman_07);
 };
@@ -218,12 +218,12 @@ class TACU_Cartel_Greek_U_O_Enforcer_Rifleman_08: TACU_Cartel_Greek_U_O_Enforcer
     magazines[] = {
         mag_4("CUP_6Rnd_HE_M203"),
         mag_5("TACU_Magazine_40Rnd_MP7"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_4("CUP_6Rnd_HE_M203"),
         mag_5("TACU_Magazine_40Rnd_MP7"),
-        mag_2("HandGrenade")
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Cartel_Greek_U_O_Enforcer_Rifleman_08);
 };

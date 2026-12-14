@@ -50,13 +50,13 @@ class TACU_Chernobog_Chosen_U_I_LAT: TACU_Chernobog_Chosen_U_I_Rifleman {
         "CUP_RPG18_M",
         mag_7("TACU_Magazine_30Rnd_545_AK"),
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "CUP_RPG18_M",
         mag_7("TACU_Magazine_30Rnd_545_AK"),
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Chernobog_Chosen_U_I_LAT);
 };
@@ -80,13 +80,13 @@ class TACU_Chernobog_Chosen_U_I_AT: TACU_Chernobog_Chosen_U_I_Rifleman {
         "CUP_PG7VM_M",
         mag_7("TACU_Magazine_30Rnd_545_AK"),
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "CUP_PG7VM_M",
         mag_7("TACU_Magazine_30Rnd_545_AK"),
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Chernobog_Chosen_U_I_AT);
 };
@@ -101,13 +101,13 @@ class TACU_Chernobog_Chosen_U_I_Teamleader: TACU_Chernobog_Chosen_U_I_Rifleman {
         "CUP_1Rnd_HE_GP25_M",
         mag_7("TACU_Magazine_30Rnd_545_AK"),
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "CUP_1Rnd_HE_GP25_M",
         mag_7("TACU_Magazine_30Rnd_545_AK"),
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Chernobog_Chosen_U_I_Teamleader);
 };

@@ -34,14 +34,14 @@ class TACU_Proxy_China_U_O_Rifleman: TACU_Main_U_OPFOR_Soldier_Base {
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     headgearList[] = {
         "tacs_Helmet_Modular_Coyote", 0.25,
@@ -88,13 +88,13 @@ class TACU_Proxy_China_U_O_Grenadier: TACU_Proxy_China_U_O_Rifleman {
         mag_8("TACU_Magazine_30Rnd_QBZ"),
         mag_5("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_QBZ"),
         mag_5("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Proxy_China_U_O_Grenadier);
 };
@@ -116,14 +116,14 @@ class TACU_Proxy_China_U_O_Marksman: TACU_Proxy_China_U_O_Rifleman {
     magazines[] = {
         mag_12("TACU_Magazine_20Rnd_QBU"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_20Rnd_QBU"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Proxy_China_U_O_Marksman);
 };
@@ -144,14 +144,14 @@ class TACU_Proxy_China_U_O_Teamleader: TACU_Proxy_China_U_O_Rifleman {
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Proxy_China_U_O_Teamleader);
 };
@@ -174,14 +174,14 @@ class TACU_Proxy_China_U_O_Autorifleman: TACU_Proxy_China_U_O_Rifleman {
     magazines[] = {
         "TACU_Magazine_100Rnd_QBZ",
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         "TACU_Magazine_100Rnd_QBZ",
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Proxy_China_U_O_Autorifleman);
 };
@@ -204,14 +204,14 @@ class TACU_Proxy_China_U_O_Machinegunner: TACU_Proxy_China_U_O_Rifleman {
     magazines[] = {
         "TACU_Magazine_150Rnd_Negev",
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         "TACU_Magazine_150Rnd_Negev",
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Proxy_China_U_O_Machinegunner);
 };
@@ -246,15 +246,15 @@ class TACU_Proxy_China_U_O_AT: TACU_Proxy_China_U_O_Rifleman {
         "RPG32_F",
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         "RPG32_F",
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Proxy_China_U_O_AT);
 };
@@ -267,15 +267,15 @@ class TACU_Proxy_China_U_O_AP: TACU_Proxy_China_U_O_AT {
         "RPG32_HE_F",
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         "RPG32_HE_F",
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
 };
 
@@ -311,12 +311,12 @@ class TACU_Proxy_China_U_O_Pilot: TACU_Proxy_China_U_O_Rifleman {
     magazines[] = {
         mag_4("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_4("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     headgearList[] = {"tacs_Helmet_PilotHeli_Tan", 1};
     EDITORPREVIEW(TACU_Proxy_China_U_O_Pilot);
@@ -340,12 +340,12 @@ class TACU_Proxy_China_U_O_Sniper: TACU_Proxy_China_U_O_Rifleman {
     magazines[] = {
         mag_6("ACE_5Rnd_127x99_Mag"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_6("ACE_5Rnd_127x99_Mag"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Proxy_China_U_O_Sniper);
 };
@@ -367,14 +367,14 @@ class TACU_Proxy_China_U_O_Spotter: TACU_Proxy_China_U_O_Rifleman {
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_QBZ"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_Proxy_China_U_O_Spotter);
 };

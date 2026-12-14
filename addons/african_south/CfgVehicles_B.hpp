@@ -34,14 +34,14 @@ class TACU_African_South_U_B_Rifleman: TACU_Main_U_BLUFOR_Soldier_Base {
     magazines[] = {
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     headgearList[] = {};
     CBA_facewearList[] = {"", 0.8, "G_Combat_lxWS", 0.2};
@@ -64,15 +64,15 @@ class TACU_African_South_U_B_CQB: TACU_African_South_U_B_Rifleman {
         mag_7("TACU_Magazine_30Rnd_STANAG"),
         mag_4("6Rnd_12Gauge_Pellets"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_7("TACU_Magazine_30Rnd_STANAG"),
         mag_4("6Rnd_12Gauge_Pellets"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_CQB);
 };
@@ -114,15 +114,15 @@ class TACU_African_South_U_B_Grenadier: TACU_African_South_U_B_Rifleman {
         mag_10("TACU_Magazine_30Rnd_STANAG"),
         mag_4("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_STANAG"),
         mag_4("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_Grenadier);
 };
@@ -144,14 +144,14 @@ class TACU_African_South_U_B_Autorifleman: TACU_African_South_U_B_Rifleman {
     magazines[] = {
         mag_7("TACU_Magazine_75Rnd_556_Surefire"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_7("TACU_Magazine_75Rnd_556_Surefire"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_Autorifleman);
 };
@@ -175,14 +175,14 @@ class TACU_African_South_U_B_Machinegunner: TACU_African_South_U_B_Rifleman {
     magazines[] = {
         mag_2("TACU_Magazine_200Rnd_556_Box"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_2("TACU_Magazine_200Rnd_556_Box"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_Machinegunner);
 };
@@ -204,14 +204,14 @@ class TACU_African_South_U_B_Marksman: TACU_African_South_U_B_Rifleman {
     magazines[] = {
         mag_11("TACU_Magazine_20Rnd_SLR"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_11("TACU_Magazine_20Rnd_SLR"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_Marksman);
 };
@@ -233,15 +233,15 @@ class TACU_African_South_U_B_TL: TACU_African_South_U_B_Rifleman {
         mag_11("TACU_Magazine_30Rnd_STANAG"),
         mag_4("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_11("TACU_Magazine_30Rnd_STANAG"),
         mag_4("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_TL);
 };
@@ -267,15 +267,15 @@ class TACU_African_South_U_B_AT: TACU_African_South_U_B_Rifleman {
         "MRAWS_HEAT_F",
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "MRAWS_HEAT_F",
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_AT);
 };
@@ -288,15 +288,15 @@ class TACU_African_South_U_B_AP: TACU_African_South_U_B_AT {
         "MRAWS_HE_F",
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "MRAWS_HE_F",
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
 };
 
@@ -322,15 +322,15 @@ class TACU_African_South_U_B_AA: TACU_African_South_U_B_Rifleman {
         "Titan_AA",
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "Titan_AA",
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_AA);
 };
@@ -353,14 +353,14 @@ class TACU_African_South_U_B_Sniper: TACU_African_South_U_B_Rifleman {
     magazines[] = {
         mag_9("7Rnd_408_Mag"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_9("7Rnd_408_Mag"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_Sniper);
 };
@@ -383,14 +383,14 @@ class TACU_African_South_U_B_Spotter: TACU_African_South_U_B_Rifleman {
     magazines[] = {
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_South_U_B_Spotter);
 };

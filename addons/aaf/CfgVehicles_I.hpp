@@ -23,32 +23,32 @@ class TACU_AAF_U_I_MP_Rifleman: TACU_Main_U_INDEP_Soldier_Base {
     };
     weapons[] = {"arifle_Mk20_F", "Throw", "Put"};
     respawnWeapons[] = {"arifle_Mk20_F", "Throw", "Put"};
-    magazines[] = {mag_4("TACU_Magazine_30Rnd_STANAG"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_STANAG"), mag_2("SmokeShell")};
+    magazines[] = {mag_4("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_AAF_U_I_MP_Rifleman);
 };
 class TACU_AAF_U_I_MP_SMG: TACU_AAF_U_I_MP_Rifleman {
     displayName = "MP (SMG)";
     weapons[] = {"SMG_02_F", "Throw", "Put"};
     respawnWeapons[] = {"SMG_02_F", "Throw", "Put"};
-    magazines[] = {mag_4("TACU_Magazine_30Rnd_SMG_02"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_SMG_02"), mag_2("SmokeShell")};
+    magazines[] = {mag_4("TACU_Magazine_30Rnd_SMG_02"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_SMG_02"), mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_AAF_U_I_MP_SMG);
 };
 class TACU_AAF_U_I_MP_Shotgun: TACU_AAF_U_I_MP_Rifleman {
     displayName = "MP (Shotgun)";
     weapons[] = {"CUP_sgun_M1014_solidstock", "Throw", "Put"};
     respawnWeapons[] = {"CUP_sgun_M1014_solidstock", "Throw", "Put"};
-    magazines[] = {mag_4("CUP_8Rnd_12Gauge_Pellets_No00_Buck"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_4("CUP_8Rnd_12Gauge_Pellets_No00_Buck"), mag_2("SmokeShell")};
+    magazines[] = {mag_4("CUP_8Rnd_12Gauge_Pellets_No00_Buck"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_4("CUP_8Rnd_12Gauge_Pellets_No00_Buck"), mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_AAF_U_I_MP_Shotgun);
 };
 class TACU_AAF_U_I_MP_LongRifle: TACU_AAF_U_I_MP_Rifleman {
     displayName = "MP (Long Rifle)";
     weapons[] = {"srifle_DMR_06_hunter_F", "Throw", "Put"};
     respawnWeapons[] = {"srifle_DMR_06_hunter_F", "Throw", "Put"};
-    magazines[] = {mag_4("TACU_Magazine_10Rnd_M1A"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_4("TACU_Magazine_10Rnd_M1A"), mag_2("SmokeShell")};
+    magazines[] = {mag_4("TACU_Magazine_10Rnd_M1A"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_4("TACU_Magazine_10Rnd_M1A"), mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_AAF_U_I_MP_LongRifle);
 };
 
@@ -82,14 +82,14 @@ class TACU_AAF_U_I_Rifleman: TACU_AAF_U_I_MP_Rifleman {
     magazines[] = {
         mag_9("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_9("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     headgearList[] = {
         "CUP_H_OpsCore_Covered_AAF", 0.33,
@@ -129,15 +129,15 @@ class TACU_AAF_U_I_Rifleman_AT: TACU_AAF_U_I_Rifleman {
         "PSRL1_AT_RF",
         mag_9("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "PSRL1_AT_RF",
         mag_9("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_AAF_U_I_Rifleman_AT);
 };
@@ -150,15 +150,15 @@ class TACU_AAF_U_I_Rifleman_AP: TACU_AAF_U_I_Rifleman_AT {
         "PSRL1_HE_RF",
         mag_9("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "PSRL1_HE_RF",
         mag_9("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
 };
 
@@ -179,13 +179,13 @@ class TACU_AAF_U_I_Grenadier: TACU_AAF_U_I_Rifleman {
         mag_9("TACU_Magazine_30Rnd_STANAG"),
         mag_6("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_9("TACU_Magazine_30Rnd_STANAG"),
         mag_6("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_AAF_U_I_Grenadier);
 };
@@ -206,14 +206,14 @@ class TACU_AAF_U_I_Marksman: TACU_AAF_U_I_Rifleman {
     magazines[] = {
         mag_7("TACU_Magazine_20Rnd_M1A"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_7("TACU_Magazine_20Rnd_M1A"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_AAF_U_I_Marksman);
 };
@@ -254,14 +254,14 @@ class TACU_AAF_U_I_MG: TACU_AAF_U_I_Rifleman {
     magazines[] = {
         "TACU_Magazine_100Rnd_762_SA77",
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "TACU_Magazine_100Rnd_762_SA77",
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_AAF_U_I_MG);
 };

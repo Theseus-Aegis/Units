@@ -30,13 +30,13 @@ class TACU_Territorial_Militia_U_O_Rifleman_Arid: TACU_Main_U_OPFOR_Soldier_Base
     };
     magazines[] = {
         mag_12("TACU_Magazine_30Rnd_545_AK"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_30Rnd_545_AK"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     headgearList[] = {
         "CUP_H_C_Ushanka_02", 0.5,
@@ -56,13 +56,13 @@ class TACU_Territorial_Militia_U_O_Rifleman02_Arid: TACU_Territorial_Militia_U_O
     };
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Territorial_Militia_U_O_Rifleman02_Arid);
 };
@@ -84,14 +84,14 @@ class TACU_Territorial_Militia_U_O_AT_Arid: TACU_Territorial_Militia_U_O_Riflema
     magazines[] = {
         "RPG7_F",
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "RPG7_F",
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Territorial_Militia_U_O_AT_Arid);
 };
@@ -110,13 +110,13 @@ class TACU_Territorial_Militia_U_O_Autorifleman_Arid: TACU_Territorial_Militia_U
     };
     magazines[] = {
         "TACU_Magazine_45Rnd_545_AK",
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "TACU_Magazine_45Rnd_545_AK",
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Territorial_Militia_U_O_Autorifleman_Arid);
 };
@@ -134,14 +134,14 @@ class TACU_Territorial_Militia_U_O_Grenadier_Arid: TACU_Territorial_Militia_U_O_
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_545_AK"),
         mag_6("CUP_1Rnd_HE_GP25_M"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_545_AK"),
         mag_6("CUP_1Rnd_HE_GP25_M"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Territorial_Militia_U_O_Grenadier_Arid);
 };
@@ -186,13 +186,13 @@ class TACU_Territorial_Militia_U_O_Marksman_Arid: TACU_Territorial_Militia_U_O_R
     };
     magazines[] = {
         mag_7("CUP_20Rnd_9x39_SP5_VSS_M"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_7("CUP_20Rnd_9x39_SP5_VSS_M"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Territorial_Militia_U_O_Marksman_Arid);
 };
@@ -208,13 +208,13 @@ class TACU_Territorial_Militia_U_O_Marksman02_Arid: TACU_Territorial_Militia_U_O
     };
     magazines[] = {
         mag_7("CUP_10Rnd_762x54_SVD_M"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_7("CUP_10Rnd_762x54_SVD_M"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Territorial_Militia_U_O_Marksman02_Arid);
 };
@@ -234,14 +234,14 @@ class TACU_Territorial_Militia_U_O_SquadLeader_Arid: TACU_Territorial_Militia_U_
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_545_AK"),
         mag_6("CUP_1Rnd_HE_GP25_M"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_545_AK"),
         mag_6("CUP_1Rnd_HE_GP25_M"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Territorial_Militia_U_O_Marksman02_Arid);
 };
@@ -260,13 +260,13 @@ class TACU_Territorial_Militia_U_O_TeamLeader_Arid: TACU_Territorial_Militia_U_O
     };
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("HandGrenade"),
-        mag_2("SmokeShell")
+        mag_2("TACU_HandGrenade"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Territorial_Militia_U_O_TeamLeader_Arid);
 };
@@ -280,8 +280,8 @@ class TACU_Territorial_Militia_U_O_Pilot_Arid: TACU_Territorial_Militia_U_O_Rifl
     respawnLinkedItems[] = {DEFAULT_ITEMS_RADIO, "CUP_H_RUS_ZSH_Shield_Down"};
     weapons[] = {"CUP_smg_vityaz", "Throw", "Put"};
     respawnWeapons[] = {"CUP_smg_vityaz", "Throw", "Put"};
-    magazines[] = {mag_2("CUP_30Rnd_9x19AP_Vityaz"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_2("CUP_30Rnd_9x19AP_Vityaz"), mag_2("SmokeShell")};
+    magazines[] = {mag_2("CUP_30Rnd_9x19AP_Vityaz"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_2("CUP_30Rnd_9x19AP_Vityaz"), mag_2("TACU_SmokeShell")};
     headgearList[] = {};
     EDITORPREVIEW(TACU_Territorial_Militia_U_O_Pilot_Arid);
 };

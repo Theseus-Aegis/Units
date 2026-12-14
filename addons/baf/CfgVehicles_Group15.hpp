@@ -104,14 +104,14 @@ class TACU_BAF_U_B_Urban_HeavyGunner: TACU_BAF_U_B_Urban_Scout {
     magazines[] = {
         mag_2("TACU_Magazine_200Rnd_65_Box"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("MiniGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_MiniGrenade")
     };
     respawnMagazines[] = {
         mag_2("TACU_Magazine_200Rnd_65_Box"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("MiniGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_MiniGrenade")
     };
     EDITORPREVIEW(TACU_BAF_U_B_Urban_HeavyGunner);
 };
@@ -176,14 +176,14 @@ class TACU_BAF_U_B_Urban_Marksman: TACU_BAF_U_B_Urban_Scout {
     magazines[] = {
         mag_10("TACU_Magazine_20Rnd_M1A"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_20Rnd_M1A"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_BAF_U_B_Urban_Marksman);
 };
@@ -254,15 +254,15 @@ class TACU_BAF_U_B_Urban_LAT: TACU_BAF_U_B_Urban_Scout {
         "MRAWS_HEAT_F",
         mag_7("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         "MRAWS_HEAT_F",
         mag_7("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_BAF_U_B_Urban_LAT);
 };
@@ -296,13 +296,13 @@ class TACU_BAF_U_B_Urban_Shotgun: TACU_BAF_U_B_Urban_Scout {
         mag_3("20Rnd_12Gauge_AA40_Pellets_lxWS"),
         mag_4("8Rnd_12Gauge_AA40_Pellets_lxWS"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_3("20Rnd_12Gauge_AA40_Pellets_lxWS"),
         mag_4("8Rnd_12Gauge_AA40_Pellets_lxWS"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_BAF_U_B_Urban_Shotgun);
 };
@@ -367,15 +367,15 @@ class TACU_BAF_U_B_Urban_Grenadier: TACU_BAF_U_B_Urban_Scout {
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_10("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_10("1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        mag_2("HandGrenade")
+        mag_2("TACU_SmokeShell"),
+        mag_2("TACU_HandGrenade")
     };
     EDITORPREVIEW(TACU_BAF_U_B_Urban_Grenadier);
 };

@@ -38,12 +38,12 @@ class CUP_I_TK_GUE_Soldier_LAT: CUP_I_TKG_Man_01 {
     respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_762_AK"), "CUP_RPG18_M"};
 };
 class CUP_I_TK_GUE_Soldier_TL: CUP_I_TKG_Man_07 {
-    magazines[] = {mag_4("TACU_Magazine_30Rnd_762_AK"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_762_AK"), mag_2("SmokeShell")};
+    magazines[] = {mag_4("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_SmokeShell")};
 };
 class CUP_I_TK_GUE_Sniper: CUP_I_TKG_Man_11 {
-    magazines[] = {mag_5("TACU_Magazine_10Rnd_VS121"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_5("TACU_Magazine_10Rnd_VS121"), mag_2("SmokeShell")};
+    magazines[] = {mag_5("TACU_Magazine_10Rnd_VS121"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_5("TACU_Magazine_10Rnd_VS121"), mag_2("TACU_SmokeShell")};
 };
 class CUP_I_TK_GUE_Soldier_AR: CUP_I_TKG_Man_03 {
     magazines[] = {mag_3("TACU_Magazine_60Rnd_545_AK")};

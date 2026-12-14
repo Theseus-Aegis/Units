@@ -6,6 +6,71 @@ class CfgMagazines {
      * MG box magazines will also have caliber in the classname.
     */
 
+    // Throwables - Non-Lethal
+    class SmokeShell;
+    class TACU_SmokeShell: SmokeShell {
+        displayName = "Generic Smoke Grenade (White)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellBlue;
+    class TACU_SmokeShellBlue: SmokeShellBlue {
+        displayName = "Generic Smoke Grenade (Blue)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellGreen;
+    class TACU_SmokeShellGreen: SmokeShellGreen {
+        displayName = "Generic Smoke Grenade (Green)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellOrange;
+    class TACU_SmokeShellOrange: SmokeShellOrange {
+        displayName = "Generic Smoke Grenade (Orange)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellPurple;
+    class TACU_SmokeShellPurple: SmokeShellPurple {
+        displayName = "Generic Smoke Grenade (Purple)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellRed;
+    class TACU_SmokeShellRed: SmokeShellRed {
+        displayName = "Generic Smoke Grenade (Red)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellYellow;
+    class TACU_SmokeShellYellow: SmokeShellYellow {
+        displayName = "Generic Smoke Grenade (Yellow)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    // Throwables - Lethal
+    class HandGrenade;
+    class TACU_HandGrenade: HandGrenade {
+        displayName = "Generic M67 Frag";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class MiniGrenade;
+    class TACU_MiniGrenade: MiniGrenade {
+        displayName = "Genericd V40 Mini";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
     // Handgun Magazines
     class 9Rnd_45ACP_Mag;
     class TACU_Magazine_8Rnd_1911: 9Rnd_45ACP_Mag {

@@ -1,12 +1,12 @@
 // Units - Syndikat
 class I_C_Soldier_Para_1_F: I_C_Soldier_base_F {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("HandGrenade")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("HandGrenade")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_HandGrenade")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_HandGrenade")};
 };
 
 class I_C_Soldier_Para_2_F: I_C_Soldier_base_F {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_3("10Rnd_9x21_Mag"), mag_2("HandGrenade")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_3("10Rnd_9x21_Mag"), mag_2("HandGrenade")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_3("10Rnd_9x21_Mag"), mag_2("TACU_HandGrenade")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_3("10Rnd_9x21_Mag"), mag_2("TACU_HandGrenade")};
 };
 
 class I_C_Soldier_Para_3_F: I_C_Soldier_base_F {
@@ -30,8 +30,8 @@ class I_C_Soldier_Para_6_F: I_C_Soldier_base_F {
 };
 
 class I_C_Soldier_Para_7_F: I_C_Soldier_base_F {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("HandGrenade")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("HandGrenade")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_HandGrenade")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_HandGrenade")};
 };
 
 class I_C_Soldier_Para_8_F: I_C_Soldier_base_F {
@@ -55,13 +55,13 @@ class I_C_Soldier_Bandit_3_F: I_C_Soldier_base_F {
 };
 
 class I_C_Soldier_Bandit_4_F: I_C_Soldier_base_F {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("MiniGrenade")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("MiniGrenade")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_MiniGrenade")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_MiniGrenade")};
 };
 
 class I_C_Soldier_Bandit_5_F: I_C_Soldier_base_F {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("MiniGrenade")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("MiniGrenade")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_MiniGrenade")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_MiniGrenade")};
 };
 
 class I_C_Soldier_Bandit_6_F: I_C_Soldier_base_F {
@@ -70,13 +70,13 @@ class I_C_Soldier_Bandit_6_F: I_C_Soldier_base_F {
 };
 
 class I_C_Soldier_Bandit_7_F: I_C_Soldier_base_F {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_2("MiniGrenade")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_2("MiniGrenade")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_MiniGrenade")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_MiniGrenade")};
 };
 
 class I_C_Soldier_Bandit_8_F: I_C_Soldier_base_F {
-    magazines[] = {mag_2("TACU_Magazine_30Rnd_545_AK"), mag_2("MiniGrenade")};
-    respawnMagazines[] = {mag_2("TACU_Magazine_30Rnd_545_AK"), mag_2("MiniGrenade")};
+    magazines[] = {mag_2("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_MiniGrenade")};
+    respawnMagazines[] = {mag_2("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_MiniGrenade")};
 };
 
 class I_C_Pilot_F: I_C_Soldier_base_F {
