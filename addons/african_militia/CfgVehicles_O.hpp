@@ -21,8 +21,8 @@ class TACU_African_Militia_U_O_Rifleman: TACU_Main_U_OPFOR_Soldier_Base {
     };
     weapons[] = {"TACU_African_Militia_W_Galat", "Throw", "Put"};
     respawnWeapons[] = {"TACU_African_Militia_W_Galat", "Throw", "Put"};
-    magazines[] = {mag_12("TACU_Magazine_30Rnd_762_AK"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_12("TACU_Magazine_30Rnd_762_AK"), mag_2("SmokeShell")};
+    magazines[] = {mag_12("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_12("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_SmokeShell")};
     headgearList[] = {
         "H_Booniehat_khk", 0.75,
         "H_Booniehat_oli", 0.75,
@@ -49,8 +49,8 @@ class TACU_African_Militia_U_O_Rifleman_02: TACU_African_Militia_U_O_Rifleman {
     uniformClass = "U_lxWS_SFIA_deserter";
     weapons[] = {"TACU_African_Militia_W_SLR", "Throw", "Put"};
     respawnWeapons[] = {"TACU_African_Militia_W_SLR", "Throw", "Put"};
-    magazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("SmokeShell")};
+    magazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_African_Militia_U_O_Rifleman_02);
 };
 
@@ -62,12 +62,12 @@ class TACU_African_Militia_U_O_Shotgunner: TACU_African_Militia_U_O_Rifleman {
     magazines[] = {
         mag_12("2Rnd_12Gauge_Pellets"),
         mag_6("2Rnd_12Gauge_Pellets"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_12("2Rnd_12Gauge_Pellets"),
         mag_6("2Rnd_12Gauge_Pellets"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_Militia_U_O_Shotgunner);
 };
@@ -81,8 +81,8 @@ class TACU_African_Militia_U_O_Medic: TACU_African_Militia_U_O_Rifleman {
     backpack = "TACU_African_Militia_B_Medic";
     weapons[] = {"TACU_African_Militia_W_SLR", "Throw", "Put"};
     respawnWeapons[] = {"TACU_African_Militia_W_SLR", "Throw", "Put"};
-    magazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("SmokeShell")};
+    magazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_African_Militia_U_O_Medic);
 };
 
@@ -104,13 +104,13 @@ class TACU_African_Militia_U_O_Grenadier: TACU_African_Militia_U_O_Rifleman {
     respawnWeapons[] = {"TACU_African_Militia_W_SLR_GL", "Throw", "Put"};
     magazines[] = {
         mag_12("TACU_Magazine_20Rnd_SLR"),
-        mag_8("1Rnd_40mm_HE_lxWS"),
-        mag_2("SmokeShell")
+        mag_8("TACU_1Rnd_40mm_HE_lxWS"),
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_20Rnd_SLR"),
-        mag_8("1Rnd_40mm_HE_lxWS"),
-        mag_2("SmokeShell")
+        mag_8("TACU_1Rnd_40mm_HE_lxWS"),
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_Militia_U_O_Grenadier);
 };
@@ -123,8 +123,8 @@ class TACU_African_Militia_U_O_Machinegunner: TACU_African_Militia_U_O_Rifleman 
     backpack = "TACU_African_Militia_B_MG";
     weapons[] = {"TACU_African_Militia_W_SA77", "Throw", "Put"};
     respawnWeapons[] = {"TACU_African_Militia_W_SA77", "Throw", "Put"};
-    magazines[] = {"100Rnd_762x51_S77_Red_lxWS", mag_2("SmokeShell")};
-    respawnMagazines[] = {"100Rnd_762x51_S77_Red_lxWS", mag_2("SmokeShell")};
+    magazines[] = {"100Rnd_762x51_S77_Red_lxWS", mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {"100Rnd_762x51_S77_Red_lxWS", mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_African_Militia_U_O_Machinegunner);
 };
 
@@ -146,12 +146,12 @@ class TACU_African_Militia_U_O_AT: TACU_African_Militia_U_O_Rifleman {
     magazines[] = {
         "RPG7_F",
         mag_12("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "RPG7_F",
         mag_12("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_Militia_U_O_AT);
 };
@@ -163,12 +163,12 @@ class TACU_African_Militia_U_O_AP: TACU_African_Militia_U_O_AT {
     magazines[] = {
         "CUP_OG7_M",
         mag_12("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         "CUP_OG7_M",
         mag_12("TACU_Magazine_30Rnd_762_AK"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
 };
 
@@ -180,8 +180,8 @@ class TACU_African_Militia_U_O_Repair: TACU_African_Militia_U_O_Rifleman {
     backpack = "TACU_African_Militia_B_Engineer";
     weapons[] = {"TACU_African_Militia_W_AK12", "Throw", "Put"};
     respawnWeapons[] = {"TACU_African_Militia_W_AK12", "Throw", "Put"};
-    magazines[] = {mag_12("TACU_Magazine_30Rnd_762_AK"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_12("TACU_Magazine_30Rnd_762_AK"), mag_2("SmokeShell")};
+    magazines[] = {mag_12("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_12("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_African_Militia_U_O_Repair);
 };
 
@@ -191,8 +191,8 @@ class TACU_African_Militia_U_O_Marksman: TACU_African_Militia_U_O_Rifleman {
     uniformClass = "U_I_C_Soldier_Para_5_F";
     weapons[] = {"TACU_African_Militia_W_VS121", "Throw", "Put"};
     respawnWeapons[] = {"TACU_African_Militia_W_VS121", "Throw", "Put"};
-    magazines[] = {mag_12("TACU_Magazine_10Rnd_VS121"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_12("TACU_Magazine_10Rnd_VS121"), mag_2("SmokeShell")};
+    magazines[] = {mag_12("TACU_Magazine_10Rnd_VS121"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_12("TACU_Magazine_10Rnd_VS121"), mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_African_Militia_U_O_Marksman);
 };
 
@@ -212,7 +212,7 @@ class TACU_African_Militia_U_O_Teamleader: TACU_African_Militia_U_O_Rifleman {
     };
     weapons[] = {"TACU_African_Militia_W_SLR", "Throw", "Put"};
     respawnWeapons[] = {"TACU_African_Militia_W_SLR", "Throw", "Put"};
-    magazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("SmokeShell")};
+    magazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_12("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell")};
     EDITORPREVIEW(TACU_African_Militia_U_O_Teamleader);
 };

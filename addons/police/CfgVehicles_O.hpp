@@ -38,14 +38,14 @@ class TACU_Police_U_O_CT_Rifleman: TACU_Main_U_OPFOR_Soldier_Base {
     magazines[] = {
         mag_9("TACU_Magazine_30Rnd_SR3M"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_9("TACU_Magazine_30Rnd_SR3M"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     headgearList[] = {"TACU_Police_Helmet_PASGT_Neck_PoliceGreen", 1};
     CBA_facewearList[] = {"G_Balaclava_oli", 0.50, "G_Balaclava_blk", 0.50};
@@ -67,14 +67,14 @@ class TACU_Police_U_O_CT_SMG_1: TACU_Police_U_O_CT_Rifleman {
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_Vityaz"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_Vityaz"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Police_U_O_CT_SMG_1);
 };
@@ -94,14 +94,14 @@ class TACU_Police_U_O_CT_SMG_2: TACU_Police_U_O_CT_Rifleman {
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_SR3M"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_SR3M"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Police_U_O_CT_SMG_2);
 };
@@ -121,14 +121,14 @@ class TACU_Police_U_O_CT_Breacher: TACU_Police_U_O_CT_Rifleman {
     magazines[] = {
         mag_8("CUP_12Rnd_B_Saiga12_Buck_00"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_8("CUP_12Rnd_B_Saiga12_Buck_00"),
         mag_3("TACU_Magazine_17Rnd_Walther"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Police_U_O_CT_Breacher);
 };

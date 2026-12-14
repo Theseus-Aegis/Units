@@ -19,12 +19,12 @@ class TACU_Chernobog_Sons_U_I_Rifleman: TACU_Chernobog_Core_Unit {
     magazines[] = {
         mag_7("TACU_Magazine_30Rnd_MSBS"),
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_7("TACU_Magazine_30Rnd_MSBS"),
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     CBA_facewearList[] = {
         "G_Bandanna_aviator", 0.3,
@@ -81,11 +81,11 @@ class TACU_Chernobog_Sons_U_I_Machinegunner: TACU_Chernobog_Sons_U_I_Rifleman {
     magazines[] = {
         "TACU_Magazine_200Rnd_65_Box",
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_2("CUP_HandGrenade_RGO"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Chernobog_Sons_U_I_Machinegunner);
 };

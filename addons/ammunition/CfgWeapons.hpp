@@ -4,6 +4,51 @@ class CfgWeapons {
      * Alters RPG firemodes.
     */
 
+    // Thrown Weapons
+    class GrenadeLauncher;
+    class Throw: GrenadeLauncher {
+        muzzles[] += {
+            "TACU_Smoke_Muzzle",
+            "TACU_Smoke_MuzzleBlue",
+            "TACU_Smoke_MuzzleGreen",
+            "TACU_Smoke_MuzzleOrange",
+            "TACU_Smoke_MuzzlePurple",
+            "TACU_Smoke_MuzzleRed",
+            "TACU_Smoke_MuzzleYellow",
+            "TACU_HandGrenade_Muzzle",
+            "TACU_MiniGrenade_Muzzle",
+        };
+
+        class ThrowMuzzle;
+        class TACU_Smoke_Muzzle: ThrowMuzzle {
+            magazines[] = {"TACU_SmokeShell"};
+        };
+        class TACU_Smoke_MuzzleBlue: ThrowMuzzle {
+            magazines[] = {"TACU_SmokeShellBlue"};
+        };
+        class TACU_Smoke_MuzzleGreen: ThrowMuzzle {
+            magazines[] = {"TACU_SmokeShellGreen"};
+        };
+        class TACU_Smoke_MuzzleOrange: ThrowMuzzle {
+            magazines[] = {"TACU_SmokeShellOrange"};
+        };
+        class TACU_Smoke_MuzzlePurple: ThrowMuzzle {
+            magazines[] = {"TACU_SmokeShellPurple"};
+        };
+        class TACU_Smoke_MuzzleRed: ThrowMuzzle {
+            magazines[] = {"TACU_SmokeShellRed"};
+        };
+        class TACU_Smoke_MuzzleYellow: ThrowMuzzle {
+            magazines[] = {"TACU_SmokeShellYellow"};
+        };
+        class TACU_HandGrenade_Muzzle: ThrowMuzzle {
+            magazines[] = {"TACU_HandGrenade"};
+        };
+        class TACU_MiniGrenade_Muzzle: ThrowMuzzle {
+            magazines[] = {"TACU_MiniGrenade"};
+        };
+    };
+
     // Magwells
     class Pistol_Base_F;
     class hgun_Pistol_01_F: Pistol_Base_F {

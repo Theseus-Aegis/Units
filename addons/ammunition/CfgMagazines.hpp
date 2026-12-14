@@ -6,6 +6,185 @@ class CfgMagazines {
      * MG box magazines will also have caliber in the classname.
     */
 
+    // Throwables - Non-Lethal
+    class SmokeShell;
+    class TACU_SmokeShell: SmokeShell {
+        displayName = "Generic Smoke Grenade (White)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellBlue;
+    class TACU_SmokeShellBlue: SmokeShellBlue {
+        displayName = "Generic Smoke Grenade (Blue)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellGreen;
+    class TACU_SmokeShellGreen: SmokeShellGreen {
+        displayName = "Generic Smoke Grenade (Green)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellOrange;
+    class TACU_SmokeShellOrange: SmokeShellOrange {
+        displayName = "Generic Smoke Grenade (Orange)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellPurple;
+    class TACU_SmokeShellPurple: SmokeShellPurple {
+        displayName = "Generic Smoke Grenade (Purple)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellRed;
+    class TACU_SmokeShellRed: SmokeShellRed {
+        displayName = "Generic Smoke Grenade (Red)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class SmokeShellYellow;
+    class TACU_SmokeShellYellow: SmokeShellYellow {
+        displayName = "Generic Smoke Grenade (Yellow)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    // Throwables - Lethal
+    class HandGrenade;
+    class TACU_HandGrenade: HandGrenade {
+        displayName = "Generic M67 Frag";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class MiniGrenade;
+    class TACU_MiniGrenade: MiniGrenade {
+        displayName = "Generic V40 Mini";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    // Launchables - Non-Lethal
+    class 1Rnd_Smoke_Grenade_shell;
+    class TACU_1Rnd_Smoke_Grenade_shell: 1Rnd_Smoke_Grenade_shell {
+        displayName = "Generic Smoke Round (White)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class 1Rnd_SmokeBlue_Grenade_shell;
+    class TACU_1Rnd_SmokeBlue_Grenade_shell: 1Rnd_SmokeBlue_Grenade_shell {
+        displayName = "Generic Smoke Round (Blue)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class 1Rnd_SmokeGreen_Grenade_shell;
+    class TACU_1Rnd_SmokeGreen_Grenade_shell: 1Rnd_SmokeGreen_Grenade_shell {
+        displayName = "Generic Smoke Round (Green)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class 1Rnd_SmokeOrange_Grenade_shell;
+    class TACU_1Rnd_SmokeOrange_Grenade_shell: 1Rnd_SmokeOrange_Grenade_shell {
+        displayName = "Generic Smoke Round (Orange)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class 1Rnd_SmokePurple_Grenade_shell;
+    class TACU_1Rnd_SmokePurple_Grenade_shell: 1Rnd_SmokePurple_Grenade_shell {
+        displayName = "Generic Smoke Round (Purple)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class 1Rnd_SmokeRed_Grenade_shell;
+    class TACU_1Rnd_SmokeRed_Grenade_shell: 1Rnd_SmokeRed_Grenade_shell {
+        displayName = "Generic Smoke Round (Red)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class 1Rnd_SmokeYellow_Grenade_shell;
+    class TACU_1Rnd_SmokeYellow_Grenade_shell: 1Rnd_SmokeYellow_Grenade_shell {
+        displayName = "Generic Smoke Round (Yellow)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class CUP_1Rnd_SMOKE_GP25_M;
+    class TACU_CUP_1Rnd_SMOKE_GP25_M: CUP_1Rnd_SMOKE_GP25_M {
+        displayName = "Generic VDG-40 Smoke (White)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class CUP_1Rnd_SmokeGreen_GP25_M;
+    class TACU_CUP_1Rnd_SmokeGreen_GP25_M: CUP_1Rnd_SmokeGreen_GP25_M {
+        displayName = "Generic VDG-40 Smoke (Green)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class CUP_1Rnd_SmokeRed_GP25_M;
+    class TACU_CUP_1Rnd_SmokeRed_GP25_M: CUP_1Rnd_SmokeRed_GP25_M {
+        displayName = "Generic VDG-40 Smoke (Red)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class CUP_1Rnd_SmokeYellow_GP25_M;
+    class TACU_CUP_1Rnd_SmokeYellow_GP25_M: CUP_1Rnd_SmokeYellow_GP25_M {
+        displayName = "Generic VDG-40 Smoke (Yellow)";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class 1Rnd_50mm_Smoke_lxWS;
+    class TACU_1Rnd_50mm_Smoke_lxWS: 1Rnd_50mm_Smoke_lxWS {
+        displayName = "Generic 50mm Smoke Grenade";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    // Launchables - Lethal
+    class 1Rnd_HE_Grenade_shell;
+    class TACU_1Rnd_HE_Grenade_shell: 1Rnd_HE_Grenade_shell {
+        displayName = "Generic 40mm HE Grenade";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class CUP_1Rnd_HE_GP25_M;
+    class TACU_CUP_1Rnd_HE_GP25_M: CUP_1Rnd_HE_GP25_M {
+        displayName = "Generic 40mm VOG-25 Grenade";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class 1Rnd_40mm_HE_lxWS;
+    class TACU_1Rnd_40mm_HE_lxWS: 1Rnd_40mm_HE_lxWS {
+        displayName = "Generic 40mm Rifle Grenade";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
+    class 1Rnd_58mm_AT_lxWS;
+    class TACU_1Rnd_58mm_AT_lxWS: 1Rnd_58mm_AT_lxWS {
+        displayName = "Generic 58mm AT Rifle Grenade";
+        scope = 1;
+        scopeCurator = 1;
+    };
+
     // Handgun Magazines
     class 9Rnd_45ACP_Mag;
     class TACU_Magazine_8Rnd_1911: 9Rnd_45ACP_Mag {

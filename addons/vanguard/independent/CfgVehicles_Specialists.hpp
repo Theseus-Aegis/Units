@@ -37,14 +37,14 @@ class TACU_Vanguard_U_I_Specialist_Rifleman: TACU_Main_U_INDEP_Soldier_Base {
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     headgearList[] = {
         "tacs_Helmet_Enc_Ballistic_DarkBlack", 1
@@ -74,14 +74,14 @@ class TACU_Vanguard_U_I_Specialist_Rifleman_AT: TACU_Vanguard_U_I_Specialist_Rif
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Vanguard_U_I_Specialist_Rifleman_AT);
 };
@@ -103,14 +103,14 @@ class TACU_Vanguard_U_I_Specialist_Grenadier: TACU_Vanguard_U_I_Specialist_Rifle
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_3("1Rnd_HE_Grenade_shell"),
-        "SmokeShell"
+        mag_3("TACU_1Rnd_HE_Grenade_shell"),
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_3("1Rnd_HE_Grenade_shell"),
-        "SmokeShell"
+        mag_3("TACU_1Rnd_HE_Grenade_shell"),
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Vanguard_U_I_Specialist_Grenadier);
 };
@@ -131,14 +131,14 @@ class TACU_Vanguard_U_I_Specialist_Marksman: TACU_Vanguard_U_I_Specialist_Riflem
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Vanguard_U_I_Specialist_Marksman);
 };
@@ -159,14 +159,14 @@ class TACU_Vanguard_U_I_Specialist_Driver: TACU_Vanguard_U_I_Specialist_Rifleman
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Vanguard_U_I_Specialist_Driver);
 };
@@ -188,15 +188,15 @@ class TACU_Vanguard_U_I_Specialist_TeamLeader: TACU_Vanguard_U_I_Specialist_Rifl
         "10Rnd_50BW_Mag_F",
         mag_10("TACU_Magazine_30Rnd_Katiba"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         "10Rnd_50BW_Mag_F",
         mag_10("TACU_Magazine_30Rnd_Katiba"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Vanguard_U_I_Specialist_TeamLeader);
 };
@@ -218,14 +218,14 @@ class TACU_Vanguard_U_I_Specialist_Autorifleman: TACU_Vanguard_U_I_Specialist_Ri
     magazines[] = {
         mag_4("TACU_Magazine_100Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_4("TACU_Magazine_100Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("HandGrenade"),
-        "SmokeShell"
+        mag_2("TACU_HandGrenade"),
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Vanguard_U_I_Specialist_Autorifleman);
 };
@@ -249,14 +249,14 @@ class TACU_Vanguard_U_I_Specialist_Medic: TACU_Vanguard_U_I_Specialist_Rifleman 
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        "HandGrenade"
+        mag_2("TACU_SmokeShell"),
+        "TACU_HandGrenade"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_2("SmokeShell"),
-        "HandGrenade"
+        mag_2("TACU_SmokeShell"),
+        "TACU_HandGrenade"
     };
     EDITORPREVIEW(TACU_Vanguard_U_I_Specialist_Medic);
 };

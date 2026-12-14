@@ -8,8 +8,8 @@ class CUP_O_TK_INS_Soldier_AAT: CUP_O_TKI_Man_02 {
     respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK")};
 };
 class CUP_O_TK_INS_Soldier_GL: CUP_O_TKI_Man_03 {
-    magazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_4("CUP_1Rnd_HE_GP25_M")};
-    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_4("CUP_1Rnd_HE_GP25_M")};
+    magazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_4("TACU_CUP_1Rnd_HE_GP25_M")};
+    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_4("TACU_CUP_1Rnd_HE_GP25_M")};
 };
 class CUP_O_TK_INS_Soldier_Enfield: CUP_O_TKI_Man_06 {};
 
@@ -26,12 +26,12 @@ class CUP_O_TK_INS_Soldier_AT: CUP_O_TKI_Man_02 {
     respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), "CUP_PG7VL_M"};
 };
 class CUP_O_TK_INS_Soldier_TL: CUP_O_TKI_Man_01 {
-    magazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_2("SmokeShell"), mag_4("CUP_1Rnd_HE_GP25_M")};
-    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_2("SmokeShell"), mag_4("CUP_1Rnd_HE_GP25_M")};
+    magazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_SmokeShell"), mag_4("TACU_CUP_1Rnd_HE_GP25_M")};
+    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_SmokeShell"), mag_4("TACU_CUP_1Rnd_HE_GP25_M")};
 };
 class CUP_O_TK_INS_Sniper: CUP_O_TKI_Man_04 {
-    magazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_2("SmokeShell")};
-    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_2("SmokeShell")};
+    magazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_4("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_SmokeShell")};
 };
 class CUP_O_TK_INS_Soldier_AR: CUP_O_TKI_Man_03 {
     magazines[] = {mag_2("TACU_Magazine_75Rnd_762_AK")};

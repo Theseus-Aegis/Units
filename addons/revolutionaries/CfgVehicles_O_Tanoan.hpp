@@ -17,11 +17,11 @@ class TACU_Revolutionaries_U_O_Tanoan_Rifleman01: TACU_Revolutionaries_U_I_Tanoa
     };
     magazines[] = {
         mag_5("TACU_Magazine_20Rnd_762_FAL"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_20Rnd_762_FAL"),
-        mag_2("SmokeShell")
+        mag_2("TACU_SmokeShell")
     };
     headgearList[] = {};
     CBA_facewearList[] = {"G_Balaclava_blk", 1};
@@ -35,13 +35,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Rifleman02: TACU_Revolutionaries_U_O_Tanoa
     respawnWeapons[] = {"srifle_DMR_06_hunter_F", "Throw", "Put"};
     magazines[] = {
         mag_5("10Rnd_Mk14_762x51_Mag"),
-        "SmokeShellRed",
-        "SmokeShellPurple"
+        "TACU_SmokeShellRed",
+        "TACU_SmokeShellPurple"
     };
     respawnMagazines[] = {
         mag_5("10Rnd_Mk14_762x51_Mag"),
-        "SmokeShellRed",
-        "SmokeShellPurple"
+        "TACU_SmokeShellRed",
+        "TACU_SmokeShellPurple"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Rifleman02);
 };
@@ -63,13 +63,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Rifleman03: TACU_Revolutionaries_U_O_Tanoa
     respawnWeapons[] = {"CUP_srifle_LeeEnfield", "Throw", "Put"};
     magazines[] = {
         mag_5("CUP_10x_303_M"),
-        "SmokeShellGreen",
-        "SmokeShellYellow"
+        "TACU_SmokeShellGreen",
+        "TACU_SmokeShellYellow"
     };
     respawnMagazines[] = {
         mag_5("CUP_10x_303_M"),
-        "SmokeShellGreen",
-        "SmokeShellYellow"
+        "TACU_SmokeShellGreen",
+        "TACU_SmokeShellYellow"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Rifleman03);
 };
@@ -81,13 +81,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Rifleman04: TACU_Revolutionaries_U_O_Tanoa
     respawnWeapons[] = {"TACU_Revolutionaries_W_CZ805A2", "Throw", "Put"};
     magazines[] = {
         mag_6("TACU_Magazine_30Rnd_556_G36"),
-        "SmokeShellBlue",
-        "SmokeShellPurple"
+        "TACU_SmokeShellBlue",
+        "TACU_SmokeShellPurple"
     };
     respawnMagazines[] = {
         mag_6("TACU_Magazine_30Rnd_556_G36"),
-        "SmokeShellBlue",
-        "SmokeShellPurple"
+        "TACU_SmokeShellBlue",
+        "TACU_SmokeShellPurple"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Rifleman04);
 };
@@ -103,13 +103,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Paramedic: TACU_Revolutionaries_U_O_Tanoan
     respawnWeapons[] = {"sgun_HunterShotgun_01_sawedoff_F", "Throw", "Put"};
     magazines[] = {
         mag_12("2Rnd_12Gauge_Pellets"),
-        "SmokeShell",
-        "SmokeShellOrange"
+        "TACU_SmokeShell",
+        "TACU_SmokeShellOrange"
     };
     respawnMagazines[] = {
         mag_12("2Rnd_12Gauge_Pellets"),
-        "SmokeShell",
-        "SmokeShellOrange"
+        "TACU_SmokeShell",
+        "TACU_SmokeShellOrange"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Paramedic);
 };
@@ -131,13 +131,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Shotgunner: TACU_Revolutionaries_U_O_Tanoa
     respawnWeapons[] = {"sgun_HunterShotgun_01_F", "Throw", "Put"};
     magazines[] = {
         mag_12("2Rnd_12Gauge_Pellets"),
-        "SmokeShell",
-        "SmokeShellGreen"
+        "TACU_SmokeShell",
+        "TACU_SmokeShellGreen"
     };
     respawnMagazines[] = {
         mag_12("2Rnd_12Gauge_Pellets"),
-        "SmokeShell",
-        "SmokeShellGreen"
+        "TACU_SmokeShell",
+        "TACU_SmokeShellGreen"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Shotgunner);
 };
@@ -159,13 +159,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Marksman: TACU_Revolutionaries_U_O_Tanoan_
     respawnWeapons[] = {"CUP_srifle_CZ550", "Throw", "Put"};
     magazines[] = {
         mag_4("CUP_5x_22_LR_17_HMR_M"),
-        "SmokeShellRed",
-        "SmokeShellBlue"
+        "TACU_SmokeShellRed",
+        "TACU_SmokeShellBlue"
     };
     respawnMagazines[] = {
         mag_4("CUP_5x_22_LR_17_HMR_M"),
-        "SmokeShellRed",
-        "SmokeShellBlue"
+        "TACU_SmokeShellRed",
+        "TACU_SmokeShellBlue"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Marksman);
 };
@@ -177,13 +177,13 @@ class TACU_Revolutionaries_U_O_Tanoan_SMG01: TACU_Revolutionaries_U_O_Tanoan_Rif
     respawnWeapons[] = {"TACU_Revolutionaries_W_MP5K", "Throw", "Put"};
     magazines[] = {
         mag_6("TACU_Magazine_30Rnd_SMG"),
-        "SmokeShellGreen",
-        "SmokeShellYellow"
+        "TACU_SmokeShellGreen",
+        "TACU_SmokeShellYellow"
     };
     respawnMagazines[] = {
         mag_6("TACU_Magazine_30Rnd_SMG"),
-        "SmokeShellGreen",
-        "SmokeShellYellow"
+        "TACU_SmokeShellGreen",
+        "TACU_SmokeShellYellow"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_SMG01);
 };
@@ -195,13 +195,13 @@ class TACU_Revolutionaries_U_O_Tanoan_SMG02: TACU_Revolutionaries_U_O_Tanoan_Rif
     respawnWeapons[] = {"CUP_smg_bizon", "Throw", "Put"};
     magazines[] = {
         mag_4("TACU_Magazine_64Rnd_Bizon"),
-        "SmokeShellOrange",
-        "SmokeShellPurple"
+        "TACU_SmokeShellOrange",
+        "TACU_SmokeShellPurple"
     };
     respawnMagazines[] = {
         mag_4("TACU_Magazine_64Rnd_Bizon"),
-        "SmokeShellOrange",
-        "SmokeShellPurple"
+        "TACU_SmokeShellOrange",
+        "TACU_SmokeShellPurple"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_SMG02);
 };
@@ -231,16 +231,16 @@ class TACU_Revolutionaries_U_O_Tanoan_Grenadier: TACU_Revolutionaries_U_O_Tanoan
         "Throw", "Put"
     };
     magazines[] = {
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_3("TACU_Magazine_17Rnd_Glock"),
-        "SmokeShell",
-        "SmokeShellPurple"
+        "TACU_SmokeShell",
+        "TACU_SmokeShellPurple"
     };
     respawnMagazines[] = {
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_3("TACU_Magazine_17Rnd_Glock"),
-        "SmokeShell",
-        "SmokeShellPurple"
+        "TACU_SmokeShell",
+        "TACU_SmokeShellPurple"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Grenadier);
 };
@@ -265,13 +265,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Machinegunner: TACU_Revolutionaries_U_O_Ta
     respawnWeapons[] = {"CUP_lmg_UK59", "Throw", "Put"};
     magazines[] = {
         mag_2("CUP_50Rnd_UK59_762x54R_Tracer"),
-        "SmokeShellOrange",
-        "SmokeShellBlue"
+        "TACU_SmokeShellOrange",
+        "TACU_SmokeShellBlue"
     };
     respawnMagazines[] = {
         mag_2("CUP_50Rnd_UK59_762x54R_Tracer"),
-        "SmokeShellOrange",
-        "SmokeShellBlue"
+        "TACU_SmokeShellOrange",
+        "TACU_SmokeShellBlue"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Machinegunner);
 };
@@ -296,13 +296,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Autorifleman: TACU_Revolutionaries_U_O_Tan
     respawnWeapons[] = {"TACU_Revolutionaries_W_FNMinimiSPW", "Throw", "Put"};
     magazines[] = {
         "TACU_Magazine_200Rnd_556_Box",
-        "SmokeShellYellow",
-        "SmokeShellRed"
+        "TACU_SmokeShellYellow",
+        "TACU_SmokeShellRed"
     };
     respawnMagazines[] = {
         "TACU_Magazine_200Rnd_556_Box",
-        "SmokeShellYellow",
-        "SmokeShellRed"
+        "TACU_SmokeShellYellow",
+        "TACU_SmokeShellRed"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Autorifleman);
 };
@@ -329,13 +329,13 @@ class TACU_Revolutionaries_U_O_Tanoan_FigureHead: TACU_Revolutionaries_U_O_Tanoa
     respawnWeapons[] = {"CUP_hgun_TaurusTracker455_gold", "Throw", "Put"};
     magazines[] = {
         mag_3("CUP_6Rnd_45ACP_M"),
-        "SmokeShellGreen",
-        "SmokeShellOrange"
+        "TACU_SmokeShellGreen",
+        "TACU_SmokeShellOrange"
     };
     respawnMagazines[] = {
         mag_3("CUP_6Rnd_45ACP_M"),
-        "SmokeShellGreen",
-        "SmokeShellOrange"
+        "TACU_SmokeShellGreen",
+        "TACU_SmokeShellOrange"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_FigureHead);
 };
@@ -360,15 +360,15 @@ class TACU_Revolutionaries_U_O_Tanoan_Leader: TACU_Revolutionaries_U_O_Tanoan_Ri
     respawnWeapons[] = {"TACU_Revolutionaries_W_CZ805_GL", "Throw", "Put"};
     magazines[] = {
         mag_6("TACU_Magazine_30Rnd_556_G36"),
-        mag_6("1Rnd_HE_Grenade_shell"),
-        "SmokeShellBlue",
-        "SmokeShellPurple"
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
+        "TACU_SmokeShellBlue",
+        "TACU_SmokeShellPurple"
     };
     respawnMagazines[] = {
         mag_6("TACU_Magazine_30Rnd_556_G36"),
-        mag_6("1Rnd_HE_Grenade_shell"),
-        "SmokeShellBlue",
-        "SmokeShellPurple"
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
+        "TACU_SmokeShellBlue",
+        "TACU_SmokeShellPurple"
     };
     headgearList[] = {"H_Booniehat_oil", 1};
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Leader);
@@ -402,13 +402,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Rocketeer: TACU_Revolutionaries_U_O_Tanoan
     };
     magazines[] = {
         mag_4("TACU_Magazine_30Rnd_MAC10"),
-        "SmokeShellRed",
-        "SmokeShellOrange"
+        "TACU_SmokeShellRed",
+        "TACU_SmokeShellOrange"
     };
     respawnMagazines[] = {
         mag_4("TACU_Magazine_30Rnd_MAC10"),
-        "SmokeShellRed",
-        "SmokeShellOrange"
+        "TACU_SmokeShellRed",
+        "TACU_SmokeShellOrange"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Rocketeer);
 };
@@ -424,13 +424,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Saboteur: TACU_Revolutionaries_U_O_Tanoan_
     respawnWeapons[] = {"hgun_PDW2000_F", "Throw", "Put"};
     magazines[] = {
         mag_6("TACU_Magazine_30Rnd_SMG"),
-        "SmokeShellYellow",
-        "SmokeShellPurple"
+        "TACU_SmokeShellYellow",
+        "TACU_SmokeShellPurple"
     };
     respawnMagazines[] = {
         mag_6("TACU_Magazine_30Rnd_SMG"),
-        "SmokeShellYellow",
-        "SmokeShellPurple"
+        "TACU_SmokeShellYellow",
+        "TACU_SmokeShellPurple"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Saboteur);
 };
@@ -453,13 +453,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Pistoleer01: TACU_Revolutionaries_U_O_Tano
     respawnWeapons[] = {"hgun_Rook40_F", "Throw", "Put"};
     magazines[] = {
         mag_6("TACU_Magazine_17Rnd_Walther"),
-        "SmokeShellGreen",
-        "SmokeShellPurple"
+        "TACU_SmokeShellGreen",
+        "TACU_SmokeShellPurple"
     };
     respawnMagazines[] = {
         mag_6("TACU_Magazine_17Rnd_Walther"),
-        "SmokeShellGreen",
-        "SmokeShellPurple"
+        "TACU_SmokeShellGreen",
+        "TACU_SmokeShellPurple"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Pistoleer01);
 };
@@ -472,13 +472,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Pistoleer02: TACU_Revolutionaries_U_O_Tano
     respawnWeapons[] = {"hgun_Pistol_heavy_01_F", "Throw", "Put"};
     magazines[] = {
         mag_4("TACU_Magazine_11Rnd_FNX"),
-        "SmokeShellYellow",
-        "SmokeShell"
+        "TACU_SmokeShellYellow",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_4("TACU_Magazine_11Rnd_FNX"),
-        "SmokeShellYellow",
-        "SmokeShell"
+        "TACU_SmokeShellYellow",
+        "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Pistoleer02);
 };
@@ -502,13 +502,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Head: TACU_Revolutionaries_U_O_Tanoan_Rifl
     respawnWeapons[] = {"cup_hgun_Deagle", "Throw", "Put"};
     magazines[] = {
         mag_4("CUP_7Rnd_50AE_Deagle"),
-        "SmokeShell",
-        "SmokeShellBlue"
+        "TACU_SmokeShell",
+        "TACU_SmokeShellBlue"
     };
     respawnMagazines[] = {
         mag_4("CUP_7Rnd_50AE_Deagle"),
-        "SmokeShell",
-        "SmokeShellBlue"
+        "TACU_SmokeShell",
+        "TACU_SmokeShellBlue"
     };
     headgearList[] = {"H_Hat_brown", 1};
     CBA_facewearList[] = {};
@@ -537,13 +537,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Rifleman01: TACU_Revolutionaries_U_O_T
     respawnWeapons[] = {"CUP_Famas_F1_Wood", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_25Rnd_556_Famas"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_25Rnd_556_Famas"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     headgearList[] = {"H_HelmetB_plain_wdl", 1};
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Rifleman01);
@@ -557,13 +557,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Rifleman02: TACU_Revolutionaries_U_O_T
     respawnWeapons[] = {"arifle_MX_ACO_pointer_F", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_30Rnd_MX"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_30Rnd_MX"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Rifleman02);
 };
@@ -576,13 +576,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Rifleman03: TACU_Revolutionaries_U_O_T
     respawnWeapons[] = {"arifle_Katiba_ARCO_pointer_F", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_30Rnd_Katiba"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_30Rnd_Katiba"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Rifleman03);
 };
@@ -596,14 +596,14 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Rifleman04: TACU_Revolutionaries_U_O_T
     magazines[] = {
         mag_5("TACU_Magazine_30Rnd_Katiba"),
         mag_5("10Rnd_50BW_Mag_F"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_30Rnd_Katiba"),
         mag_5("10Rnd_50BW_Mag_F"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Rifleman04);
 };
@@ -620,13 +620,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Medic: TACU_Revolutionaries_U_O_Tanoan
     respawnWeapons[] = {"CUP_arifle_X95_Grippod", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_30Rnd_STANAG"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_30Rnd_STANAG"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Medic);
 
@@ -641,14 +641,14 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Shotgunner: TACU_Revolutionaries_U_O_T
     magazines[] = {
         mag_5("CUP_8Rnd_12Gauge_Pellets_No00_Buck"),
         mag_5("CUP_8Rnd_12Gauge_Slug"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("CUP_8Rnd_12Gauge_Pellets_No00_Buck"),
         mag_5("CUP_8Rnd_12Gauge_Slug"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Shotgunner);
 };
@@ -661,13 +661,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Marksman: TACU_Revolutionaries_U_O_Tan
     respawnWeapons[] = {"TACU_Revolutionaries_W_M24", "Throw", "Put"};
     magazines[] = {
         mag_8("CUP_5Rnd_762x51_M24"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("CUP_5Rnd_762x51_M24"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Marksman);
 };
@@ -680,13 +680,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_SMG01: TACU_Revolutionaries_U_O_Tanoan
     respawnWeapons[] = {"CUP_smg_MP5SD6", "Throw", "Put"};
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_MP5"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_MP5"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_SMG01);
 };
@@ -699,13 +699,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_SMG02: TACU_Revolutionaries_U_O_Tanoan
     respawnWeapons[] = {"CUP_smg_PS90_olive", "Throw", "Put"};
     magazines[] = {
         mag_8("TACU_Magazine_50Rnd_P90"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_50Rnd_P90"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_SMG02);
 };
@@ -719,14 +719,14 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Grenadier: TACU_Revolutionaries_U_O_Ta
     magazines[] = {
         mag_5("CUP_6Rnd_HE_M203"),
         mag_3("TACU_Magazine_Cylinder"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("CUP_6Rnd_HE_M203"),
         mag_3("TACU_Magazine_Cylinder"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Grenadier);
 };
@@ -740,13 +740,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Machinegunner: TACU_Revolutionaries_U_
     respawnWeapons[] = {"CUP_lmg_M60E4_norail_jungle", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_100Rnd_762_M240"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_100Rnd_762_M240"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Machinegunner);
 };
@@ -760,13 +760,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Autorifleman: TACU_Revolutionaries_U_O
     respawnWeapons[] = {"arifle_MX_SW_Black_Hamr_pointer_F", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_100Rnd_MX"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_100Rnd_MX"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Autorifleman);
 };
@@ -781,13 +781,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Figure_Head: TACU_Revolutionaries_U_O_
     respawnWeapons[] = {"CUP_arifle_M4_MOE_BW", "Throw", "Put"};
     magazines[] = {
         mag_8("CUP_10Rnd_50BW_Mag_M4_M"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_8("CUP_10Rnd_50BW_Mag_M4_M"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     headgearList[] = {"H_HelmetSpecO_blk", 1};
     CBA_facewearList[] = {};
@@ -804,15 +804,15 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Leader: TACU_Revolutionaries_U_O_Tanoa
     respawnWeapons[] = {"CUP_arifle_Mk17_STD_EGLM_woodland", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_20Rnd_762_SCARH"),
-        mag_5("1Rnd_HE_Grenade_shell"),
-        "HandGrenade",
-        "SmokeShell"
+        mag_5("TACU_1Rnd_HE_Grenade_shell"),
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_20Rnd_762_SCARH"),
-        mag_5("1Rnd_HE_Grenade_shell"),
-        "HandGrenade",
-        "SmokeShell"
+        mag_5("TACU_1Rnd_HE_Grenade_shell"),
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     headgearList[] = {"CUP_H_RUS_Altyn_Shield_Down_khaki", 1};
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Leader);
@@ -837,13 +837,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Rocketeer: TACU_Revolutionaries_U_O_Ta
     };
     magazines[] = {
         mag_5("TACU_Magazine_50Rnd_P90"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_50Rnd_P90"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Rocketeer);
 };
@@ -856,13 +856,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Pistoleer01: TACU_Revolutionaries_U_O_
     respawnWeapons[] = {"CUP_hgun_TEC9_FA", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_32Rnd_TEC9"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_32Rnd_TEC9"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Pistoleer01);
 };
@@ -875,13 +875,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Pistoleer02: TACU_Revolutionaries_U_O_
     respawnWeapons[] = {"CUP_hgun_UZI", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_32Rnd_UZI"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_32Rnd_UZI"),
-        "HandGrenade",
-        mag_2("SmokeShell")
+        "TACU_HandGrenade",
+        mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Revolutionaries_U_O_Tanoan_Vet_Pistoleer02);
 };
@@ -896,13 +896,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Head: TACU_Revolutionaries_U_O_Tanoan_
     respawnWeapons[] = {"CUP_smg_SA61", "Throw", "Put"};
     magazines[] = {
         mag_4("CUP_50Rnd_B_765x17_Ball_M"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_4("CUP_50Rnd_B_765x17_Ball_M"),
-        "HandGrenade",
-        "SmokeShell"
+        "TACU_HandGrenade",
+        "TACU_SmokeShell"
     };
     headgearList[] = {"H_HelmetAggressor_F", 1};
     CBA_facewearList[] = {};
