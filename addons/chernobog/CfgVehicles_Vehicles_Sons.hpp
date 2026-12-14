@@ -123,5 +123,5 @@ class TACU_Chernobog_Sons_V_I_Hilux_BMP1_Armored: TACU_Hilux_Armored_BMP1_Base {
     editorSubcategory = "TACU_Chernobog_Sons_Cars";
     crew = "TACU_Chernobog_Sons_U_I_Rifleman";
     typicalCargo[] = {"TACU_Chernobog_Sons_U_I_Rifleman"};
-    EDITORPREVIEW(TACU_Chernobog_Sons_V_I_Hilux_BMP1_Armored);
+    //EDITORPREVIEW(TACU_Chernobog_Sons_V_I_Hilux_BMP1_Armored);
 };

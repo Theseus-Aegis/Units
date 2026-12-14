@@ -451,8 +451,7 @@ class CfgVehicles {
     class TACU_Assets_Item_Uniform_Prisoner_Outfit_Orange_Clean: Item_Base_F {
         dlc = QUOTE(PREFIX);
         author = "Facel";
-        scope = 2;
-        scopeCurator = 2;
+        scope = 1;
         vehicleClass = "ItemsUniforms";
         displayName = "Prisoner Outfit (Orange, Clean)";
         class TransportItems {

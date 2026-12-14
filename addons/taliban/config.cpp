@@ -84,6 +84,7 @@ class CfgPatches {
             "TACU_Taliban_Veterans_U_I_Scout",
             "TACU_Taliban_Veterans_U_I_Machinegunner",
             "TACU_Taliban_Veterans_U_I_AT",
+            "TACU_Taliban_Veterans_U_I_AP",
             "TACU_Taliban_Veterans_U_I_Driver",
             // Vehicles - Independent
             "TACU_Taliban_Veterans_V_I_Kamaz_ZU23",
@@ -127,6 +128,7 @@ class CfgPatches {
             "TACU_Taliban_Veterans_U_O_Scout",
             "TACU_Taliban_Veterans_U_O_Machinegunner",
             "TACU_Taliban_Veterans_U_O_AT",
+            "TACU_Taliban_Veterans_U_O_AP",
             "TACU_Taliban_Veterans_U_O_Driver",
             // Vehicles - Opfor
             "TACU_Taliban_Veterans_V_O_Kamaz_ZU23",

@@ -213,12 +213,12 @@ class CfgPatches {
             "TACU_Mercenaries_V_I_Low_Mini_Spike_AT",
             "TACU_Mercenaries_V_I_Low_ZU23",
             // Turrets - Independent, Medium
-            "TACU_Mercenaries_V_O_Medium_MK6",
+            "TACU_Mercenaries_V_I_Medium_MK6",
             "TACU_Mercenaries_V_I_Medium_HMG_50",
             "TACU_Mercenaries_V_I_Medium_Mini_Spike_AT",
             "TACU_Mercenaries_V_I_Medium_ZU23",
             // Turrets - Independent, High
-            "TACU_Mercenaries_V_O_High_MK6",
+            "TACU_Mercenaries_V_I_High_MK6",
             "TACU_Mercenaries_V_I_High_HMG_50",
             "TACU_Mercenaries_V_I_High_Mini_Spike_AT",
             "TACU_Mercenaries_V_I_High_ZU23"
