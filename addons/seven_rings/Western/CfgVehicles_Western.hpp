@@ -123,14 +123,14 @@ class TACU_Seven_Rings_Western_U_I_Leader: TACU_Seven_Rings_Western_U_I_Rifleman
     };
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_MSBS"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_MSBS"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")
@@ -303,14 +303,14 @@ class TACU_Seven_Rings_Western_U_I_Grenadier: TACU_Seven_Rings_Western_U_I_Rifle
     };
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_MSBS"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_MSBS"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")

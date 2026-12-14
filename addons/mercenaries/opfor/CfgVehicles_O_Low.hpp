@@ -214,14 +214,14 @@ class TACU_Mercenaries_U_O_Low_Grenadier: TACU_Mercenaries_U_O_Low_Rifleman {
         "Throw", "Put"
     };
     magazines[] = {
-        mag_10("1Rnd_HE_Grenade_shell"),
+        mag_10("TACU_1Rnd_HE_Grenade_shell"),
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
-        mag_10("1Rnd_HE_Grenade_shell"),
+        mag_10("TACU_1Rnd_HE_Grenade_shell"),
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),
@@ -290,14 +290,14 @@ class TACU_Mercenaries_U_O_Low_SquadLeader: TACU_Mercenaries_U_O_Low_Rifleman {
         "Throw", "Put"
     };
     magazines[] = {
-        mag_10("1Rnd_HE_Grenade_shell"),
+        mag_10("TACU_1Rnd_HE_Grenade_shell"),
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
-        mag_10("1Rnd_HE_Grenade_shell"),
+        mag_10("TACU_1Rnd_HE_Grenade_shell"),
         mag_8("TACU_Magazine_30Rnd_STANAG"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),

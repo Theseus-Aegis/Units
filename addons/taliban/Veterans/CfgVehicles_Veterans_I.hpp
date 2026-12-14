@@ -138,14 +138,14 @@ class TACU_Taliban_Veterans_U_I_Leader: TACU_Taliban_Veterans_U_I_Rifleman_01 {
     };
     magazines[] = {
         mag_12("TACU_Magazine_35Rnd_R4"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         "TACU_HandGrenade",
         "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_35Rnd_R4"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         "TACU_HandGrenade",
         "TACU_SmokeShell"
@@ -168,14 +168,14 @@ class TACU_Taliban_Veterans_U_I_Grenadier: TACU_Taliban_Veterans_U_I_Rifleman_01
     };
     magazines[] = {
         mag_10("TACU_Magazine_20Rnd_SLR"),
-        mag_4("1Rnd_40mm_HE_lxWS"),
+        mag_4("TACU_1Rnd_40mm_HE_lxWS"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         "TACU_HandGrenade",
         "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_20Rnd_SLR"),
-        mag_4("1Rnd_40mm_HE_lxWS"),
+        mag_4("TACU_1Rnd_40mm_HE_lxWS"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         "TACU_HandGrenade",
         "TACU_SmokeShell"

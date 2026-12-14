@@ -135,8 +135,8 @@ class TACU_Chernobog_Children_U_I_Squadleader: TACU_Chernobog_Children_U_I_Rifle
     };
     weapons[] = {"CUP_arifle_AKM_GL", "Throw", "Put"};
     respawnWeapons[] = {"CUP_arifle_AKM_GL", "Throw", "Put"};
-    magazines[] = {"CUP_1Rnd_HE_GP25_M", mag_7("TACU_Magazine_30Rnd_762_AK")};
-    respawnMagazines[] = {"CUP_1Rnd_HE_GP25_M", mag_7("TACU_Magazine_30Rnd_762_AK")};
+    magazines[] = {"TACU_CUP_1Rnd_HE_GP25_M", mag_7("TACU_Magazine_30Rnd_762_AK")};
+    respawnMagazines[] = {"TACU_CUP_1Rnd_HE_GP25_M", mag_7("TACU_Magazine_30Rnd_762_AK")};
     EDITORPREVIEW(TACU_Chernobog_Children_U_I_Squadleader);
 };
 class TACU_Chernobog_Children_U_I_Teamleader: TACU_Chernobog_Children_U_I_Rifleman_01 {

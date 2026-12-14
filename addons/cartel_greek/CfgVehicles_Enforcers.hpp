@@ -61,13 +61,13 @@ class TACU_Cartel_Greek_U_O_Enforcer_Rifleman_02: TACU_Cartel_Greek_U_O_Enforcer
     };
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_556_G36"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_15Rnd_M9"),
         mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_556_G36"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_15Rnd_M9"),
         mag_2("TACU_HandGrenade")
     };

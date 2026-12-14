@@ -231,13 +231,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Grenadier: TACU_Revolutionaries_U_O_Tanoan
         "Throw", "Put"
     };
     magazines[] = {
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_3("TACU_Magazine_17Rnd_Glock"),
         "TACU_SmokeShell",
         "TACU_SmokeShellPurple"
     };
     respawnMagazines[] = {
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_3("TACU_Magazine_17Rnd_Glock"),
         "TACU_SmokeShell",
         "TACU_SmokeShellPurple"
@@ -360,13 +360,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Leader: TACU_Revolutionaries_U_O_Tanoan_Ri
     respawnWeapons[] = {"TACU_Revolutionaries_W_CZ805_GL", "Throw", "Put"};
     magazines[] = {
         mag_6("TACU_Magazine_30Rnd_556_G36"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         "TACU_SmokeShellBlue",
         "TACU_SmokeShellPurple"
     };
     respawnMagazines[] = {
         mag_6("TACU_Magazine_30Rnd_556_G36"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         "TACU_SmokeShellBlue",
         "TACU_SmokeShellPurple"
     };
@@ -804,13 +804,13 @@ class TACU_Revolutionaries_U_O_Tanoan_Vet_Leader: TACU_Revolutionaries_U_O_Tanoa
     respawnWeapons[] = {"CUP_arifle_Mk17_STD_EGLM_woodland", "Throw", "Put"};
     magazines[] = {
         mag_5("TACU_Magazine_20Rnd_762_SCARH"),
-        mag_5("1Rnd_HE_Grenade_shell"),
+        mag_5("TACU_1Rnd_HE_Grenade_shell"),
         "TACU_HandGrenade",
         "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_5("TACU_Magazine_20Rnd_762_SCARH"),
-        mag_5("1Rnd_HE_Grenade_shell"),
+        mag_5("TACU_1Rnd_HE_Grenade_shell"),
         "TACU_HandGrenade",
         "TACU_SmokeShell"
     };

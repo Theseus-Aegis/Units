@@ -103,13 +103,13 @@ class TACU_Vanguard_U_I_Specialist_Grenadier: TACU_Vanguard_U_I_Specialist_Rifle
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_3("1Rnd_HE_Grenade_shell"),
+        mag_3("TACU_1Rnd_HE_Grenade_shell"),
         "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_MX"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
-        mag_3("1Rnd_HE_Grenade_shell"),
+        mag_3("TACU_1Rnd_HE_Grenade_shell"),
         "TACU_SmokeShell"
     };
     EDITORPREVIEW(TACU_Vanguard_U_I_Specialist_Grenadier);

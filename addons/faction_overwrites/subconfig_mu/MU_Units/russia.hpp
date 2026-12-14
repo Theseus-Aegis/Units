@@ -13,8 +13,8 @@ class O_MU_RUSP_TL_F: O_MU_RUSP_base_F {
     respawnMagazines[] = {mag_9("TACU_Magazine_30Rnd_762_AK"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
 };
 class O_MU_RUSP_GL_F: O_MU_RUSP_base_F {
-    magazines[] = {mag_9("TACU_Magazine_30Rnd_762_AK"), mag_10("1Rnd_HE_Grenade_shell"), mag_2("UGL_FlareRed_F"), mag_3("1Rnd_SmokePurple_Grenade_shell"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
-    respawnMagazines[] = {mag_9("TACU_Magazine_30Rnd_762_AK"), mag_10("1Rnd_HE_Grenade_shell"), mag_2("UGL_FlareRed_F"), mag_3("1Rnd_SmokePurple_Grenade_shell"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
+    magazines[] = {mag_9("TACU_Magazine_30Rnd_762_AK"), mag_10("TACU_1Rnd_HE_Grenade_shell"), mag_2("UGL_FlareRed_F"), mag_3("TACU_1Rnd_SmokePurple_Grenade_shell"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_9("TACU_Magazine_30Rnd_762_AK"), mag_10("TACU_1Rnd_HE_Grenade_shell"), mag_2("UGL_FlareRed_F"), mag_3("TACU_1Rnd_SmokePurple_Grenade_shell"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
 };
 class O_MU_RUSP_medic_F: O_MU_RUSP_base_F {
     magazines[] = {mag_7("TACU_Magazine_30Rnd_762_AK"), mag_3("TACU_Magazine_17Rnd_Walther"), "TACU_HandGrenade", mag_2("TACU_SmokeShell")};

@@ -16,8 +16,8 @@ class I_G_Soldier_SL_F: I_G_Soldier_base_F {
 };
 
 class I_G_Soldier_TL_F: I_G_Soldier_base_F {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_Magazine_8Rnd_1911"), mag_2("TACU_HandGrenade"), mag_3("1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_4("1Rnd_Smoke_Grenade_shell")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_Magazine_8Rnd_1911"), mag_2("TACU_HandGrenade"), mag_3("1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_4("1Rnd_Smoke_Grenade_shell")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_Magazine_8Rnd_1911"), mag_2("TACU_HandGrenade"), mag_3("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_4("TACU_1Rnd_Smoke_Grenade_shell")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_Magazine_8Rnd_1911"), mag_2("TACU_HandGrenade"), mag_3("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_4("TACU_1Rnd_Smoke_Grenade_shell")};
 };
 
 class I_G_Soldier_AR_F: I_G_Soldier_base_F {
@@ -41,8 +41,8 @@ class I_G_Soldier_exp_F: I_G_Soldier_base_F {
 };
 
 class I_G_Soldier_GL_F: I_G_Soldier_base_F {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_HandGrenade"), mag_2("TACU_MiniGrenade"), mag_3("1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_4("1Rnd_Smoke_Grenade_shell")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_HandGrenade"), mag_2("TACU_MiniGrenade"), mag_3("1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_4("1Rnd_Smoke_Grenade_shell")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_HandGrenade"), mag_2("TACU_MiniGrenade"), mag_3("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_4("TACU_1Rnd_Smoke_Grenade_shell")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_HandGrenade"), mag_2("TACU_MiniGrenade"), mag_3("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_4("TACU_1Rnd_Smoke_Grenade_shell")};
 };
 
 class I_G_Soldier_M_F: I_G_Soldier_base_F {

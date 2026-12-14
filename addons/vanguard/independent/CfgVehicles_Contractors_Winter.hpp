@@ -145,14 +145,14 @@ class TACU_Vanguard_U_I_Contractor_Winter_Grenadier: TACU_Vanguard_U_I_Contracto
     };
     magazines[] = {
         mag_10("TACU_Magazine_30Rnd_STANAG"),
-        mag_3("1Rnd_HE_Grenade_shell"),
+        mag_3("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),
         "TACU_SmokeShell"
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_30Rnd_STANAG"),
-        mag_3("1Rnd_HE_Grenade_shell"),
+        mag_3("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_HandGrenade"),
         "TACU_SmokeShell"

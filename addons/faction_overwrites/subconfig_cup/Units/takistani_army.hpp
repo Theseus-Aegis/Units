@@ -4,8 +4,8 @@ class CUP_O_TK_Soldier: CUP_O_TK_Soldier_03 {
     respawnMagazines[] = {mag_6("TACU_Magazine_20Rnd_762_FAL"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell")};
 };
 class CUP_O_TK_Soldier_GL: CUP_O_TK_Soldier_03 {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_6("1Rnd_HE_Grenade_shell"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_6("1Rnd_HE_Grenade_shell"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_6("TACU_1Rnd_HE_Grenade_shell"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_STANAG"), mag_6("TACU_1Rnd_HE_Grenade_shell"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell")};
 };
 class CUP_O_TK_Soldier_Backpack: CUP_O_TK_Soldier {};
 class CUP_O_TK_Soldier_AAT: CUP_O_TK_Soldier {};
@@ -96,8 +96,8 @@ class CUP_O_TK_Commander: CUP_O_TK_Soldier_01 {
     respawnMagazines[] = {mag_4("TACU_Magazine_20Rnd_762_FAL"), mag_2("TACU_SmokeShell"), mag_2("CUP_6Rnd_45ACP_M")};
 };
 class CUP_O_TK_SpecOps: CUP_O_TK_Soldier_03 {
-    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell"), mag_4("1Rnd_HE_Grenade_shell"), mag_4("TACU_Magazine_10Rnd_Makarov")};
-    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell"), mag_4("1Rnd_HE_Grenade_shell"), mag_4("TACU_Magazine_10Rnd_Makarov")};
+    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell"), mag_4("TACU_1Rnd_HE_Grenade_shell"), mag_4("TACU_Magazine_10Rnd_Makarov")};
+    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell"), mag_4("TACU_1Rnd_HE_Grenade_shell"), mag_4("TACU_Magazine_10Rnd_Makarov")};
 };
 class CUP_O_TK_SpecOps_TL: CUP_O_TK_SpecOps {
     magazines[] = {mag_8("TACU_Magazine_20Rnd_762_FAL"), mag_2("CUP_HandGrenade_RGD5"), mag_2("TACU_SmokeShell"), mag_4("TACU_Magazine_10Rnd_Makarov")};

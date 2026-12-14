@@ -16,8 +16,8 @@ class CUP_O_INS_Soldier_Ammo: CUP_Creatures_Military_CHDKZ_Soldier_07 {
     respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_HandGrenade")};
 };
 class CUP_O_INS_Soldier_GL: CUP_Creatures_Military_CHDKZ_Soldier_08 {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_6("CUP_1Rnd_HE_GP25_M")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_6("CUP_1Rnd_HE_GP25_M")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_6("TACU_CUP_1Rnd_HE_GP25_M")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_6("TACU_CUP_1Rnd_HE_GP25_M")};
 };
 class CUP_O_INS_Officer: CUP_Creatures_Military_CHDKZ_Soldier_10 {
     magazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell"), mag_2("TACU_Magazine_10Rnd_Makarov")};

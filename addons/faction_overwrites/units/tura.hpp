@@ -33,8 +33,8 @@ class I_SFIA_deserter_lxWS: I_SFIA_soldier_lxWS {
 };
 class I_Tura_deserter_lxWS: I_SFIA_deserter_lxWS {};
 class I_SFIA_defector_lxWS: I_SFIA_soldier_lxWS {
-    magazines[] = {mag_5("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell"), mag_2("1Rnd_40mm_HE_lxWS"), "1Rnd_58mm_AT_lxWS"};
-    respawnMagazines[] = {mag_5("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell"), mag_2("1Rnd_40mm_HE_lxWS"), "1Rnd_58mm_AT_lxWS"};
+    magazines[] = {mag_5("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell"), mag_2("TACU_1Rnd_40mm_HE_lxWS"), "TACU_1Rnd_58mm_AT_lxWS"};
+    respawnMagazines[] = {mag_5("TACU_Magazine_20Rnd_SLR"), mag_2("TACU_SmokeShell"), mag_2("TACU_1Rnd_40mm_HE_lxWS"), "TACU_1Rnd_58mm_AT_lxWS"};
 };
 class I_PMC_Soldier_01_lxWS: B_Soldier_F {
     magazines[] = {mag_6("TACU_Magazine_50Rnd_P90"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_SmokeShell"), mag_2("TACU_HandGrenade")};
@@ -59,8 +59,8 @@ class I_SFIA_crew_lxWS: I_crew_F {
     respawnMagazines[] = {mag_6("TACU_Magazine_35Rnd_R4"), mag_2("TACU_MiniGrenade"), mag_2("TACU_SmokeShell")};
 };
 class I_Tura_soldier_UAV_lxWS: I_Tura_deserter_lxWS {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_3("TACU_SmokeShellGreen"), mag_2("1Rnd_40mm_HE_lxWS"), mag_2("1Rnd_50mm_Smoke_lxWS"), "1Rnd_58mm_AT_lxWS"};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_3("TACU_SmokeShellGreen"), mag_2("1Rnd_40mm_HE_lxWS"), mag_2("1Rnd_50mm_Smoke_lxWS"), "1Rnd_58mm_AT_lxWS"};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_3("TACU_SmokeShellGreen"), mag_2("TACU_1Rnd_40mm_HE_lxWS"), mag_2("TACU_1Rnd_50mm_Smoke_lxWS"), "TACU_1Rnd_58mm_AT_lxWS"};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_3("TACU_SmokeShellGreen"), mag_2("TACU_1Rnd_40mm_HE_lxWS"), mag_2("TACU_1Rnd_50mm_Smoke_lxWS"), "TACU_1Rnd_58mm_AT_lxWS"};
 };
 class I_Tura_HeavyGunner_lxWS: I_Tura_deserter_lxWS {
     magazines[] = {mag_5("TACU_Magazine_100Rnd_762_SA77"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};

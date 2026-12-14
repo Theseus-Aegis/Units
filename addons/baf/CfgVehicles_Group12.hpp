@@ -13,8 +13,8 @@ class TACU_BAF_U_B_Desert_Scout: B_D_CTRG_Soldier_lxWS {
 };
 class TACU_BAF_U_B_Desert_Demolitions: B_D_CTRG_Soldier_Exp_lxWS {
     MACRO_GROUP_12_DEFAULT;
-    magazines[] = {mag_10("1Rnd_HE_Grenade_shell"), mag_4("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_SmokeShell")};
-    respawnMagazines[] = {mag_10("1Rnd_HE_Grenade_shell"), mag_4("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_SmokeShell")};
+    magazines[] = {mag_10("TACU_1Rnd_HE_Grenade_shell"), mag_4("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_10("TACU_1Rnd_HE_Grenade_shell"), mag_4("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_SmokeShell")};
 };
 class TACU_BAF_U_B_Desert_HeavyGunner: B_D_CTRG_Soldier_HG_lxWS {
     MACRO_GROUP_12_DEFAULT;
@@ -23,8 +23,8 @@ class TACU_BAF_U_B_Desert_HeavyGunner: B_D_CTRG_Soldier_HG_lxWS {
 };
 class TACU_BAF_U_B_Desert_JTAC: B_D_CTRG_Soldier_JTAC_lxWS {
     MACRO_GROUP_12_DEFAULT;
-    magazines[] = {mag_8("TACU_Magazine_35Rnd_R4"), mag_4("1Rnd_HE_Grenade_shell"), mag_2("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_SmokeShell")};
-    respawnMagazines[] = {mag_8("TACU_Magazine_35Rnd_R4"), mag_4("1Rnd_HE_Grenade_shell"), mag_2("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_SmokeShell")};
+    magazines[] = {mag_8("TACU_Magazine_35Rnd_R4"), mag_4("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_8("TACU_Magazine_35Rnd_R4"), mag_4("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_SmokeShell")};
 };
 class TACU_BAF_U_B_Desert_Marksman: B_D_CTRG_Soldier_M_lxWS {
     MACRO_GROUP_12_DEFAULT;

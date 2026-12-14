@@ -75,12 +75,12 @@ class TACU_Taliban_Militia_U_I_Leader: TACU_Taliban_Militia_U_I_Rifleman_01 {
     respawnWeapons[] = {"arifle_VelkoR5_GL_lxWS", "Throw", "Put"};
     magazines[] = {
         mag_12("TACU_Magazine_35Rnd_R4"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_35Rnd_R4"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Taliban_Militia_U_I_Leader);
@@ -93,12 +93,12 @@ class TACU_Taliban_Militia_U_I_Grenadier: TACU_Taliban_Militia_U_I_Rifleman_01 {
     respawnWeapons[] = {"arifle_SLR_GL_lxWS", "Throw", "Put"};
     magazines[] = {
         mag_12("TACU_Magazine_20Rnd_SLR"),
-        mag_4("1Rnd_40mm_HE_lxWS"),
+        mag_4("TACU_1Rnd_40mm_HE_lxWS"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_20Rnd_SLR"),
-        mag_4("1Rnd_40mm_HE_lxWS"),
+        mag_4("TACU_1Rnd_40mm_HE_lxWS"),
         mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_Taliban_Militia_U_I_Grenadier);

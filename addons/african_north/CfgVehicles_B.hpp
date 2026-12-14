@@ -144,13 +144,13 @@ class TACU_African_North_U_B_Grenadier: TACU_African_North_U_B_Rifleman {
     };
     magazines[] = {
         mag_10("TACU_Magazine_35Rnd_R4"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_35Rnd_R4"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")
     };
@@ -376,13 +376,13 @@ class TACU_African_North_U_B_Teamleader: TACU_African_North_U_B_Rifleman {
     };
     magazines[] = {
         mag_10("TACU_Magazine_35Rnd_R4"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_10("TACU_Magazine_35Rnd_R4"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")
     };

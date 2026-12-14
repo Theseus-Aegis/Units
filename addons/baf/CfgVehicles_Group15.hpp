@@ -365,14 +365,14 @@ class TACU_BAF_U_B_Urban_Grenadier: TACU_BAF_U_B_Urban_Scout {
     };
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_STANAG"),
-        mag_10("1Rnd_HE_Grenade_shell"),
+        mag_10("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_STANAG"),
-        mag_10("1Rnd_HE_Grenade_shell"),
+        mag_10("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")

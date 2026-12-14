@@ -24,8 +24,8 @@ class O_MU_LIVP_soldier_a: O_MU_LIVP_soldier_base {
     respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_SmokeShell"), mag_2("TACU_HandGrenade")};
 };
 class O_MU_LIVP_soldier_gl: O_MU_LIVP_soldier_base {
-    magazines[] = {mag_8("TACU_Magazine_30Rnd_762_AK"), mag_5("1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_2("TACU_HandGrenade")};
-    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_762_AK"), mag_5("1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_2("TACU_HandGrenade")};
+    magazines[] = {mag_8("TACU_Magazine_30Rnd_762_AK"), mag_5("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_2("TACU_HandGrenade")};
+    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_762_AK"), mag_5("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_SmokeShell"), mag_2("TACU_HandGrenade")};
 };
 class O_MU_LIVP_soldier_at: O_MU_LIVP_soldier_base {
     magazines[] = {mag_8("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_SmokeShell"), mag_2("TACU_HandGrenade"), "RPG7_F"};

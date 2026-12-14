@@ -16,8 +16,8 @@ class CUP_I_GUE_Soldier_LAT: CUP_Creatures_Military_NAPA_Soldier_Base {
     respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_762_AK"), mag_2("TACU_HandGrenade"), "CUP_RPG18_M"};
 };
 class CUP_I_GUE_Soldier_GL: CUP_Creatures_Military_NAPA_Soldier_Base {
-    magazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_6("CUP_1Rnd_HE_GP25_M")};
-    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_6("CUP_1Rnd_HE_GP25_M")};
+    magazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_6("TACU_CUP_1Rnd_HE_GP25_M")};
+    respawnMagazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_6("TACU_CUP_1Rnd_HE_GP25_M")};
 };
 class CUP_I_GUE_Officer: CUP_Creatures_Military_NAPA_Soldier_Base {
     magazines[] = {mag_6("TACU_Magazine_30Rnd_545_AK"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};

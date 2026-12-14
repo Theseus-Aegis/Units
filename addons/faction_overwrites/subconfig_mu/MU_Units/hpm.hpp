@@ -12,12 +12,12 @@ class O_MU_militia_SL_F: O_MU_militia_base_F {
     respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
 };
 class O_MU_militia_TL_F: O_MU_militia_base_F {
-    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_6("1Rnd_HE_Grenade_shell"), mag_2("1Rnd_Smoke_Grenade_shell"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
-    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_6("1Rnd_HE_Grenade_shell"), mag_2("1Rnd_Smoke_Grenade_shell"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
+    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_6("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_1Rnd_Smoke_Grenade_shell"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_6("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_1Rnd_Smoke_Grenade_shell"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
 };
 class O_MU_militia_GL_F: O_MU_militia_base_F {
-    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_6("1Rnd_HE_Grenade_shell"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
-    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_6("1Rnd_HE_Grenade_shell"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
+    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_6("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_6("TACU_1Rnd_HE_Grenade_shell"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
 };
 class O_MU_militia_crew_F: O_MU_militia_base_F {
     magazines[] = {mag_6("TACU_Magazine_30Rnd_SMG"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};

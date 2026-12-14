@@ -104,12 +104,12 @@ class TACU_African_Militia_U_O_Grenadier: TACU_African_Militia_U_O_Rifleman {
     respawnWeapons[] = {"TACU_African_Militia_W_SLR_GL", "Throw", "Put"};
     magazines[] = {
         mag_12("TACU_Magazine_20Rnd_SLR"),
-        mag_8("1Rnd_40mm_HE_lxWS"),
+        mag_8("TACU_1Rnd_40mm_HE_lxWS"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_12("TACU_Magazine_20Rnd_SLR"),
-        mag_8("1Rnd_40mm_HE_lxWS"),
+        mag_8("TACU_1Rnd_40mm_HE_lxWS"),
         mag_2("TACU_SmokeShell")
     };
     EDITORPREVIEW(TACU_African_Militia_U_O_Grenadier);

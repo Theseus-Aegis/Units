@@ -112,14 +112,14 @@ class TACU_Proxy_Russia_U_O_Grenadier: TACU_Proxy_Russia_U_O_Rifleman {
     };
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")
@@ -171,14 +171,14 @@ class TACU_Proxy_Russia_U_O_Teamleader: TACU_Proxy_Russia_U_O_Rifleman {
     };
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_762_AK"),
-        mag_4("1Rnd_HE_Grenade_shell"),
+        mag_4("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_11Rnd_FNX"),
         mag_2("TACU_SmokeShell"),
         mag_2("TACU_HandGrenade")

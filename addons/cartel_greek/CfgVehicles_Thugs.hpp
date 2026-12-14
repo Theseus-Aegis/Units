@@ -78,12 +78,12 @@ class TACU_Cartel_Greek_U_O_Thug_Rifleman_04: TACU_Cartel_Greek_U_O_Thug_Riflema
         "Throw", "Put"
     };
     magazines[] = {
-        mag_7("1Rnd_HE_Grenade_shell"),
+        mag_7("TACU_1Rnd_HE_Grenade_shell"),
         mag_9("TACU_Magazine_30Rnd_MAC10"),
         mag_2("TACU_HandGrenade")
     };
     respawnMagazines[] = {
-        mag_7("1Rnd_HE_Grenade_shell"),
+        mag_7("TACU_1Rnd_HE_Grenade_shell"),
         mag_9("TACU_Magazine_30Rnd_MAC10"),
         mag_2("TACU_HandGrenade")
     };

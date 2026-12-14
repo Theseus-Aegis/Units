@@ -1,4 +1,45 @@
 class CfgMagazineWells {
+    // Grenade Launchers
+    class CBA_40mm_GP {
+        TACU_ai[] = {
+            "TACU_CUP_1Rnd_HE_GP25_M",
+            "TACU_CUP_1Rnd_SmokeYellow_GP25_M",
+            "TACU_CUP_1Rnd_SmokeRed_GP25_M",
+            "TACU_CUP_1Rnd_SmokeGreen_GP25_M",
+            "TACU_CUP_1Rnd_SMOKE_GP25_M"
+        };
+    };
+
+    class CBA_40mm_M203 {
+        TACU_ai[] = {
+            "TACU_1Rnd_Smoke_Grenade_shell",
+            "TACU_1Rnd_SmokeBlue_Grenade_shell",
+            "TACU_1Rnd_SmokeGreen_Grenade_shell",
+            "TACU_1Rnd_SmokeOrange_Grenade_shell",
+            "TACU_1Rnd_SmokePurple_Grenade_shell",
+            "TACU_1Rnd_SmokeRed_Grenade_shell",
+            "TACU_1Rnd_SmokeYellow_Grenade_shell",
+            "TACU_1Rnd_HE_Grenade_shell"
+        };
+    };
+
+    class CBA_40mm_EGLM {
+        TACU_ai[] = {
+            "TACU_1Rnd_Smoke_Grenade_shell",
+            "TACU_1Rnd_SmokeBlue_Grenade_shell",
+            "TACU_1Rnd_SmokeGreen_Grenade_shell",
+            "TACU_1Rnd_SmokeOrange_Grenade_shell",
+            "TACU_1Rnd_SmokePurple_Grenade_shell",
+            "TACU_1Rnd_SmokeRed_Grenade_shell",
+            "TACU_1Rnd_SmokeYellow_Grenade_shell",
+            "TACU_1Rnd_HE_Grenade_shell"
+        };
+    };
+
+    class SLR_Grenades {
+        TACU_ai[] = {"TACU_1Rnd_40mm_HE_lxWS", "TACU_1Rnd_58mm_AT_lxWS", "TACU_1Rnd_50mm_Smoke_lxWS"};
+    };
+
     // Handguns
     class CBA_9x19_Walther {
         TACU_ai[] = {"TACU_Magazine_17Rnd_Walther"};
@@ -147,7 +188,7 @@ class CfgMagazineWells {
         TACU_ai[] = {"TACU_Magazine_150Rnd_Negev"};
     };
 
-    // CUP MagazineWells
+    // CUP Magazine Wells
     class CBA_45ACP_Grease {
         TACU_ai[] = {"TACU_Magazine_30Rnd_M3A1"};
     };

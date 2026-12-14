@@ -177,13 +177,13 @@ class TACU_AAF_U_I_Grenadier: TACU_AAF_U_I_Rifleman {
     };
     magazines[] = {
         mag_9("TACU_Magazine_30Rnd_STANAG"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_9("TACU_Magazine_30Rnd_STANAG"),
-        mag_6("1Rnd_HE_Grenade_shell"),
+        mag_6("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         mag_2("TACU_SmokeShell")
     };

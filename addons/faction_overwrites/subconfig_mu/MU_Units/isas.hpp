@@ -12,8 +12,8 @@ class O_MU_islam_TL_F: O_MU_islam_base_F {
     respawnMagazines[] = {mag_7("TACU_Magazine_30Rnd_762_AK"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
 };
 class O_MU_islam_GL_F: O_MU_islam_base_F {
-    magazines[] = {mag_7("TACU_Magazine_30Rnd_762_AK"), mag_7("1Rnd_HE_Grenade_shell"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
-    respawnMagazines[] = {mag_7("TACU_Magazine_30Rnd_762_AK"), mag_7("1Rnd_HE_Grenade_shell"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
+    magazines[] = {mag_7("TACU_Magazine_30Rnd_762_AK"), mag_7("TACU_1Rnd_HE_Grenade_shell"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
+    respawnMagazines[] = {mag_7("TACU_Magazine_30Rnd_762_AK"), mag_7("TACU_1Rnd_HE_Grenade_shell"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
 };
 class O_MU_islam_AR_F: O_MU_islam_base_F {
     magazines[] = {mag_3("TACU_Magazine_200Rnd_556_Box"), mag_3("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_MiniGrenade"), mag_2("TACU_SmokeShell")};

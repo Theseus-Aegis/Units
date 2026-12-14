@@ -86,13 +86,13 @@ class TACU_Proxy_China_U_O_Grenadier: TACU_Proxy_China_U_O_Rifleman {
     };
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_QBZ"),
-        mag_5("1Rnd_HE_Grenade_shell"),
+        mag_5("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_QBZ"),
-        mag_5("1Rnd_HE_Grenade_shell"),
+        mag_5("TACU_1Rnd_HE_Grenade_shell"),
         mag_2("TACU_Magazine_17Rnd_Walther"),
         mag_2("TACU_SmokeShell")
     };

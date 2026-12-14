@@ -20,12 +20,12 @@ class CUP_I_RACS_Medic: CUP_I_RACS_Desert_Soldier_02 {
     respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_Magazine_17Rnd_Walther"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};
 };
 class CUP_I_RACS_SL: CUP_I_RACS_Desert_Soldier_01 {
-    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_Magazine_17Rnd_Walther"), mag_6("1Rnd_HE_Grenade_shell")};
-    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_Magazine_17Rnd_Walther"), mag_6("1Rnd_HE_Grenade_shell")};
+    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_Magazine_17Rnd_Walther"), mag_6("TACU_1Rnd_HE_Grenade_shell")};
+    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_Magazine_17Rnd_Walther"), mag_6("TACU_1Rnd_HE_Grenade_shell")};
 };
 class CUP_I_RACS_GL: CUP_I_RACS_Desert_Soldier_01 {
-    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_6("1Rnd_HE_Grenade_shell")};
-    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_6("1Rnd_HE_Grenade_shell")};
+    magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_6("TACU_1Rnd_HE_Grenade_shell")};
+    respawnMagazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_6("TACU_1Rnd_HE_Grenade_shell")};
 };
 class CUP_I_RACS_M: CUP_I_RACS_Desert_Soldier_01 {
     magazines[] = {mag_8("TACU_Magazine_30Rnd_STANAG"), mag_2("TACU_HandGrenade"), mag_2("TACU_SmokeShell")};

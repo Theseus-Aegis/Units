@@ -133,13 +133,13 @@ class TACU_Territorial_Militia_U_O_Grenadier_Arid: TACU_Territorial_Militia_U_O_
     };
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_545_AK"),
-        mag_6("CUP_1Rnd_HE_GP25_M"),
+        mag_6("TACU_CUP_1Rnd_HE_GP25_M"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_545_AK"),
-        mag_6("CUP_1Rnd_HE_GP25_M"),
+        mag_6("TACU_CUP_1Rnd_HE_GP25_M"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")
     };
@@ -233,13 +233,13 @@ class TACU_Territorial_Militia_U_O_SquadLeader_Arid: TACU_Territorial_Militia_U_
     };
     magazines[] = {
         mag_8("TACU_Magazine_30Rnd_545_AK"),
-        mag_6("CUP_1Rnd_HE_GP25_M"),
+        mag_6("TACU_CUP_1Rnd_HE_GP25_M"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
         mag_8("TACU_Magazine_30Rnd_545_AK"),
-        mag_6("CUP_1Rnd_HE_GP25_M"),
+        mag_6("TACU_CUP_1Rnd_HE_GP25_M"),
         mag_2("TACU_HandGrenade"),
         mag_2("TACU_SmokeShell")
     };

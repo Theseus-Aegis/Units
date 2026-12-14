@@ -98,13 +98,13 @@ class TACU_Chernobog_Chosen_U_I_Teamleader: TACU_Chernobog_Chosen_U_I_Rifleman {
     weapons[] = {"TACU_Chernobog_W_AK74M_GL", "Throw", "Put"};
     respawnWeapons[] = {"TACU_Chernobog_W_AK74M_GL", "Throw", "Put"};
     magazines[] = {
-        "CUP_1Rnd_HE_GP25_M",
+        "TACU_CUP_1Rnd_HE_GP25_M",
         mag_7("TACU_Magazine_30Rnd_545_AK"),
         mag_2("CUP_HandGrenade_RGO"),
         mag_2("TACU_SmokeShell")
     };
     respawnMagazines[] = {
-        "CUP_1Rnd_HE_GP25_M",
+        "TACU_CUP_1Rnd_HE_GP25_M",
         mag_7("TACU_Magazine_30Rnd_545_AK"),
         mag_2("CUP_HandGrenade_RGO"),
         mag_2("TACU_SmokeShell")
