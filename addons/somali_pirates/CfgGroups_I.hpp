@@ -1,7 +1,7 @@
 class TACU_Somali_Pirates_I {
     name = "[TACU] Somali Pirates";
 
-    class TACU_Somali_Pirates_Infantry_I {
+    class Infantry {
         name = "Infantry";
 
         class TACU_Somali_Pirates_G_Patrol {

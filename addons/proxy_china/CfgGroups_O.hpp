@@ -1,4 +1,4 @@
-class TACU_Proxy_China_Infantry_O {
+class Infantry {
     name = "Infantry";
 
     class TACU_Proxy_China_G_Patrol {

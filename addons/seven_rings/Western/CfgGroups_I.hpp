@@ -1,7 +1,7 @@
 class TACU_Seven_Rings_I {
     name = "[TACU] Seven Rings (West)";
 
-    class TACU_Seven_Rings_Infantry_I {
+    class Infantry {
         name = "Infantry";
 
         class TACU_Seven_Rings_G_Patrol {

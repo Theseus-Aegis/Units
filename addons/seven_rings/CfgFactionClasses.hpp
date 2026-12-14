@@ -5,7 +5,7 @@ class CfgFactionClasses {
         priority = 2;
     };
     class TACU_Seven_Rings_Western: TACU_Seven_Rings_Eastern {
-        displayName = "Seven Rings (West)";
+        displayName = "[TACU] Seven Rings (West)";
         side = 2;
     };
 };

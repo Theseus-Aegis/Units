@@ -1,4 +1,4 @@
-class TACU_Taliban_Militia_Infantry_O {
+class Infantry {
     name = "Infantry";
 
     class TACU_Taliban_G_Patrol_Militia {

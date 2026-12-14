@@ -1,7 +1,7 @@
 class TACU_African_South_B {
     name = "[TACU] Southern Africa";
 
-    class TACU_African_South_Infantry_B {
+    class Infantry {
         name = "Infantry";
 
         class TACU_African_South_G_Patrol {

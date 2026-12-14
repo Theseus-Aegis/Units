@@ -1,5 +1,5 @@
 // Autumn Groups
-class TACU_UN_G_Autumn_I {
+class Infantry {
     name = "Infantry (Autumn)";
 
     class TACU_UN_G_Patrol_Autumn {
