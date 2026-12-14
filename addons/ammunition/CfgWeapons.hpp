@@ -8,15 +8,15 @@ class CfgWeapons {
     class GrenadeLauncher;
     class Throw: GrenadeLauncher {
         muzzles[] += {
-            "TACU_SmokeShell",
-            "TACU_SmokeShellBlue",
-            "TACU_SmokeShellGreen",
-            "TACU_SmokeShellOrange",
-            "TACU_SmokeShellPurple",
-            "TACU_SmokeShellRed",
-            "TACU_SmokeShellYellow",
-            "TACU_HandGrenade",
-            "TACU_MiniGrenade",
+            "TACU_Smoke_Muzzle",
+            "TACU_Smoke_MuzzleBlue",
+            "TACU_Smoke_MuzzleGreen",
+            "TACU_Smoke_MuzzleOrange",
+            "TACU_Smoke_MuzzlePurple",
+            "TACU_Smoke_MuzzleRed",
+            "TACU_Smoke_MuzzleYellow",
+            "TACU_HandGrenade_Muzzle",
+            "TACU_MiniGrenade_Muzzle",
         };
 
         class ThrowMuzzle;
