@@ -48,7 +48,7 @@ class CfgPatches {
             "TACU_BAF_V_B_Arid_Polaris_AT",
             "TACU_BAF_V_B_Arid_AW101",
             "TACU_BAF_V_B_Arid_FV510_Warrior",
-            "TACU_BAF_V_Arid_FV510_Warrior_SLAT",
+            "TACU_BAF_V_B_Arid_FV510_Warrior_SLAT",
             // Tropic Units
             "TACU_BAF_U_B_Tropic_Scout",
             "TACU_BAF_U_B_Tropic_Demolitions",

@@ -4,8 +4,6 @@ class CfgPatches {
     class ADDON {
         name = COMPONENT_NAME;
         units[] = {
-            // Units
-            "TACU_Assets_TestUnit",
             // Vehicles
             "TACU_AH6_LittleBird_Base",
             "TACU_Assault_Boat_Base",
@@ -70,7 +68,6 @@ class CfgPatches {
             "TACU_Speedboat_Minigun_Base",
             "TACU_Taru_Transport_Base",
             "TACU_Tigris_Base",
-            "TACU_Transport_Van_Base",
             "TACU_Transport_Van_Base",
             "TACU_Truck_Base",
             "TACU_Typhoon_Base",

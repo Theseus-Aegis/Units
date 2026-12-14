@@ -1,8 +1,7 @@
 class CfgVehicles {
     class Weapon_Base_F;
     class TACU_Assets_W_Item_HK416A5_Arid: Weapon_Base_F {
-        scope = 2;
-        scopeCurator = 2;
+        scope = 1;
         vehicleClass = "WeaponsPrimary";
         author = "Mike";
         displayName = "HK416A5 14.5 "" (Arid)";

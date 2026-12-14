@@ -131,7 +131,7 @@ class CfgVehicles {
     };
 };
 
-class Extended_Init_Eventhandlers {
+class Extended_Init_EventHandlers {
     class TACU_Main_U_BLUFOR_Soldier_Base {
         class TACU_Main_headgear_init {
             init = "if (local (_this select 0)) then {[(_this select 0), [], []] call BIS_fnc_unitHeadgear;};";
